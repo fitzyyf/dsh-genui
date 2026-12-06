@@ -28,6 +28,19 @@ Pressing the button sends the choice as the user's next message.
 An `app` block instead runs a self-contained HTML page in a sandbox with no
 network access.
 
+## Credits and provenance
+
+This plugin is a port of [anh-chu/paseo-plugin-genui](https://github.com/anh-chu/paseo-plugin-genui)
+(the "Generative UI" plugin for [Paseo](https://github.com/getpaseo/paseo),
+MIT/Apache-2.0 — see [its license](https://github.com/anh-chu/paseo-plugin-genui/blob/main/LICENSE)).
+The component language, the 88-component catalog, the gallery examples, and the
+fence/gallery/render architecture originate there; this repository adapts them
+to the DeepSeek Harness plugin API — the Host half (`src/host/`, Harness
+system-prompt section, HTTP route, `render_ui` tool), the DOM port of the React
+Native primitives (`src/dom/`), and the Harness slot registrations
+(`src/client.tsx`) are written for this host. All credit for the original
+design and examples belongs to the upstream author.
+
 ## Read the manual
 
 `docs/MANUAL.md` covers the architecture, the spec language, every component

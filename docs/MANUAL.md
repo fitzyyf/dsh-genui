@@ -54,6 +54,10 @@ DeepSeek Harness 插件 `dsh-genui` 的实现方式与使用方式。
 
 ## 三、实现方式
 
+### 3.0 来源说明
+
+本插件是 [anh-chu/paseo-plugin-genui](https://github.com/anh-chu/paseo-plugin-genui)（Paseo 的 Generative UI 插件）向 DeepSeek Harness 的移植。组件语言、88 个组件的目录、gallery 示例和围栏/画廊/渲染的架构都来自上游项目，作者为 anh-chu。本仓库做了面向本主机的适配：Host 半部分（`src/host/`：系统提示词段落、HTTP 路由、`render_ui` 工具）、React Native 原语到 DOM 的映射（`src/dom/`）、以及 Harness 槽位注册（`src/client.tsx`）是为本主机重写的。
+
 ### 3.1 目录结构
 
 | 层 | 文件数 | 行数 | 职责 |
