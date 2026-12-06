@@ -1,0 +1,10 @@
+$features = ["sync"]
+Card("初始版本要包含哪些功能？", [
+  OptionCards($features, [
+    {value: "auth", title: "登录", detail: "邮件链接和通行密钥", icon: "UserRoundPlus"},
+    {value: "sync", title: "离线同步", detail: "本地优先，自动合并冲突", icon: "ArrowReloadHorizontal"},
+    {value: "search", title: "搜索", detail: "全文检索所有笔记", icon: "Search"},
+    {value: "ci", title: "CI 流水线", detail: "每次推送都跑测试和预览", icon: "Workflow"}
+  ], label: "可多选"),
+  Text("已选：" + ($features.length == 0 ? "还没选" : $features.join(", ")))
+])

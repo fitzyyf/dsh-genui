@@ -1,0 +1,5 @@
+$annual = false
+Card("Pro 方案", [
+  Toggle($annual, "按年付费（免 2 个月）"),
+  Metric("价格", $annual ? "$240/年" : "$24/月", tone: "good")
+])

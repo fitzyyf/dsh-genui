@@ -1,0 +1,8 @@
+$seats = 10
+$plan = "专业版"
+price = $plan == "专业版" ? 29 : 12
+Card("报价", [
+  Row([Choice($plan, ["基础版", "专业版"]), Slider($seats, 1, 50, label: "席位")]),
+  Metric("Total", "$" + fmt(price * $seats), tone: "good"),
+  Button("选 " + $plan, Send("选 " + $plan))
+])

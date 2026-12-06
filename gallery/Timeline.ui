@@ -1,0 +1,8 @@
+Card("事故，10 月 9 日", [
+  Timeline([
+    {time: "09:12", title: "开始部署", detail: "v2.4.0 发布到生产环境"},
+    {time: "09:20", title: "错误率上升", detail: "5xx 达到 2.1%", tone: "bad"},
+    {time: "09:31", title: "已回滚", tone: "warn"},
+    {time: "09:40", title: "已恢复", tone: "good"}
+  ])
+])

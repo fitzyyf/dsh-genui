@@ -1,0 +1,8 @@
+Card("3.0 版本发布", [
+  Steps([
+    {title: "冻结", detail: "周四中午", status: "done"},
+    {title: "测试", detail: "在预发布环境跑冒烟测试", status: "current"},
+    {title: "上线", detail: "等待 App Store 审核", status: "blocked"},
+    {title: "公告"}
+  ])
+])

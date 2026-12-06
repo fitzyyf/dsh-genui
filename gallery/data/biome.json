@@ -1,0 +1,229 @@
+{
+ "summary": {
+  "changed": 0,
+  "unchanged": 2,
+  "matches": 0,
+  "duration": 9391250,
+  "errors": 2,
+  "warnings": 9,
+  "infos": 0,
+  "skipped": 0,
+  "suggestedFixesSkipped": 0,
+  "diagnosticsNotPrinted": 0,
+  "scannerDuration": 1019625
+ },
+ "diagnostics": [
+  {
+   "severity": "warning",
+   "message": "出现意外的 any。请指定其他类型。",
+   "category": "lint/suspicious/noExplicitAny",
+   "location": {
+    "path": "data/src/json-logic.ts",
+    "start": {
+     "line": 43,
+     "column": 83
+    },
+    "end": {
+     "line": 43,
+     "column": 86
+    }
+   },
+   "advices": []
+  },
+  {
+   "severity": "warning",
+   "message": "此注释里用了不安全的 @ts-ignore 指令。",
+   "category": "lint/suspicious/noTsIgnore",
+   "location": {
+    "path": "data/src/json-logic.ts",
+    "start": {
+     "line": 57,
+     "column": 6
+    },
+    "end": {
+     "line": 57,
+     "column": 16
+    }
+   },
+   "advices": [
+    {
+     "start": {
+      "line": 58,
+      "column": 3
+     },
+     "end": {
+      "line": 58,
+      "column": 5
+     },
+     "text": "安全修复：改用 @ts-expect-error 指令。"
+    }
+   ]
+  },
+  {
+   "severity": "warning",
+   "message": "此导入未使用。",
+   "category": "lint/correctness/noUnusedImports",
+   "location": {
+    "path": "data/src/json-logic.ts",
+    "start": {
+     "line": 6,
+     "column": 8
+    },
+    "end": {
+     "line": 6,
+     "column": 24
+    }
+   },
+   "advices": []
+  },
+  {
+   "severity": "warning",
+   "message": "禁止使用非空断言。",
+   "category": "lint/style/noNonNullAssertion",
+   "location": {
+    "path": "data/src/mapMath.ts",
+    "start": {
+     "line": 66,
+     "column": 17
+    },
+    "end": {
+     "line": 66,
+     "column": 27
+    }
+   },
+   "advices": []
+  },
+  {
+   "severity": "warning",
+   "message": "出现意外的 any。请指定其他类型。",
+   "category": "lint/suspicious/noExplicitAny",
+   "location": {
+    "path": "data/src/mapMath.ts",
+    "start": {
+     "line": 88,
+     "column": 79
+    },
+    "end": {
+     "line": 88,
+     "column": 82
+    }
+   },
+   "advices": []
+  },
+  {
+   "severity": "warning",
+   "message": "变量 first 未使用。",
+   "category": "lint/correctness/noUnusedVariables",
+   "location": {
+    "path": "data/src/mapMath.ts",
+    "start": {
+     "line": 66,
+     "column": 9
+    },
+    "end": {
+     "line": 66,
+     "column": 14
+    }
+   },
+   "advices": []
+  },
+  {
+   "severity": "warning",
+   "message": "变量 zoom 未使用。",
+   "category": "lint/correctness/noUnusedVariables",
+   "location": {
+    "path": "data/src/mapMath.ts",
+    "start": {
+     "line": 73,
+     "column": 9
+    },
+    "end": {
+     "line": 73,
+     "column": 13
+    }
+   },
+   "advices": []
+  },
+  {
+   "severity": "warning",
+   "message": "此 let 声明的变量只被赋值一次。",
+   "category": "lint/style/useConst",
+   "location": {
+    "path": "data/src/mapMath.ts",
+    "start": {
+     "line": 79,
+     "column": 3
+    },
+    "end": {
+     "line": 79,
+     "column": 6
+    }
+   },
+   "advices": [
+    {
+     "start": {
+      "line": 79,
+      "column": 7
+     },
+     "end": {
+      "line": 79,
+      "column": 12
+     },
+     "text": "安全修复：改用 const。"
+    }
+   ]
+  },
+  {
+   "severity": "warning",
+   "message": "变量 debug 未使用。",
+   "category": "lint/correctness/noUnusedVariables",
+   "location": {
+    "path": "data/src/mapMath.ts",
+    "start": {
+     "line": 89,
+     "column": 9
+    },
+    "end": {
+     "line": 89,
+     "column": 14
+    }
+   },
+   "advices": []
+  },
+  {
+   "severity": "error",
+   "message": "依赖类型隐式转换时，用 == 可能不安全。",
+   "category": "lint/suspicious/noDoubleEquals",
+   "location": {
+    "path": "data/src/json-logic.ts",
+    "start": {
+     "line": 52,
+     "column": 53
+    },
+    "end": {
+     "line": 52,
+     "column": 55
+    }
+   },
+   "advices": []
+  },
+  {
+   "severity": "error",
+   "message": "依赖类型隐式转换时，用 == 可能不安全。",
+   "category": "lint/suspicious/noDoubleEquals",
+   "location": {
+    "path": "data/src/mapMath.ts",
+    "start": {
+     "line": 72,
+     "column": 59
+    },
+    "end": {
+     "line": 72,
+     "column": 61
+    }
+   },
+   "advices": []
+  }
+ ],
+ "command": "lint"
+}

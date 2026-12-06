@@ -1,0 +1,9 @@
+$items = [{item: "玛格丽特披萨", price: 24, shared: true}, {item: "一瓶葡萄酒", price: 32, shared: true}, {item: "提拉米苏", price: 9, shared: false}]
+$people = 3
+total = sum($items.map(r => r.price))
+shared = sum($items.filter(r => r.shared).map(r => r.price))
+Card("分摊账单", [
+  EditableTable($items, columns: [{key: "item", label: "项目"}, {key: "price", label: "单价（$）", type: "number"}, {key: "shared", label: "参与分摊", type: "boolean"}]),
+  Stepper($people, 1, 20, label: "分摊人数"),
+  Row([Metric("合计", "$" + fmt(total, 2)), Metric("人均分摊", "$" + fmt(shared / $people, 2), tone: "good"), Metric("不参与分摊", "$" + fmt(total - shared, 2))])
+])

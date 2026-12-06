@@ -1,0 +1,4 @@
+$primary = "#7A9E8E"
+Card("沉静冥想配色", [
+  Swatches([{value: "#3F5F52", name: "深色（文字、按钮）"}, {value: "#7A9E8E", name: "主色"}, {value: "#E8C9A0", name: "暖色点缀"}, {value: "#F7F5F0", name: "背景"}, {value: "#DCE8E2", name: "柔和（表面）"}, {value: "#2B2F33", name: "墨黑"}], $primary, label: "主色")
+])

@@ -1,0 +1,11 @@
+Card("评审：src/worker/queue.ts", [
+  Findings([
+    {severity: "high", title: "重试时丢掉了任务的数据", file: "src/worker/queue.ts", line: 88, detail: "requeue() 只传了 id", fix: "把数据一起传过去"},
+    {severity: "medium", title: "退避没有上限", file: "src/worker/queue.ts", line: 120, detail: "任务卡住时延迟会一直翻倍"}
+  ], comments: true, editable: true),
+  Row([
+    Button("加一个回归测试", Queue("为丢掉的数据加一个回归测试")),
+    Button("退避上限设成 5 分钟", Queue("把退避上限设成 5 分钟"))
+  ]),
+  Row([Other(), Button("修掉这些", Send("修掉上面这些问题。"), variant: "primary")])
+])

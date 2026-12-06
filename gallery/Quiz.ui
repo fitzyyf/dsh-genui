@@ -1,0 +1,6 @@
+Card("Git 撤销，小测一下", [
+  Quiz([
+    {q: "哪个命令能撤销已推送的提交而不改写历史？", options: ["git reset --hard", "git revert", "git checkout"], answer: 1, why: "revert 会新增一个提交，把旧提交反向抵消。"},
+    {q: "git stash pop 做什么？", options: ["删除 stash", "应用最近的 stash 并丢弃它", "列出所有 stash"], answer: 1}
+  ])
+])

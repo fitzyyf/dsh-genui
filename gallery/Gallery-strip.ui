@@ -1,0 +1,14 @@
+Card("值得一试的葡萄牙甜点", [
+  Gallery([
+    {query: "pastel de nata", caption: "葡式蛋挞"},
+    {query: "bola de berlim", caption: "柏林球"},
+    {query: "travesseiro de Sintra", caption: "辛特拉枕头酥"},
+    {query: "queijada de Sintra", caption: "辛特拉奶酪挞"},
+    {query: "pão de ló", caption: "葡式海绵蛋糕"},
+    {query: "ovos moles Aveiro", caption: "阿威罗蛋黄糖"},
+    {query: "bolo de arroz", caption: "米香蛋糕"},
+    {query: "pastel de Tentúgal", caption: "滕图加尔酥"},
+    {query: "Bolo Rei", caption: "国王蛋糕"},
+    {query: "broa de mel", caption: "蜂蜜玉米面包"}
+  ])
+])

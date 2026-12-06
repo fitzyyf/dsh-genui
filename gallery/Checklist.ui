@@ -1,0 +1,6 @@
+$done = ["备份"]
+items = ["备份", "迁移", "功能开关", "变更日志"]
+Card("发布前检查清单", [
+  Checklist($done, items),
+  Progress($done.length, max: items.length, label: "就绪度", tone: $done.length == items.length ? "good" : "info")
+])

@@ -1,0 +1,15 @@
+Card("发布计划", [
+  Calendar([
+    {date: "2026-10-05", title: "功能冻结", tone: "warn"},
+    {date: "2026-10-09", title: "候选版本 1"},
+    {date: "2026-10-09", title: "文档复核"},
+    {date: "2026-10-14", title: "候选版本 2"},
+    {date: "2026-10-20", title: "安全评审", tone: "bad"},
+    {date: "2026-10-20", title: "变更日志草稿"},
+    {date: "2026-10-20", title: "性能优化"},
+    {date: "2026-10-20", title: "翻译"},
+    {date: "2026-10-27", title: "发布 3.0", tone: "good"},
+    {date: "2026-11-03", title: "复盘", tone: "neutral"},
+    {date: "2026-11-17", title: "3.0.1 补丁"}
+  ])
+])

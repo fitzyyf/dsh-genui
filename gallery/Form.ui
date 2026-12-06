@@ -1,0 +1,8 @@
+$audience = "所有人"
+$channels = []
+$notes = ""
+Card("先问几个问题", [Form([
+  Choice($audience, ["所有人", "候补名单", "内测用户"], label: "发给谁？"),
+  Checklist($channels, ["邮件", "推送", "应用内"], label: "用哪些渠道？"),
+  TextArea($notes, label: "还有别的吗？")
+], submit: "提交答案")])

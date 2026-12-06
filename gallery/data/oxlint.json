@@ -1,0 +1,156 @@
+{
+ "diagnostics": [
+  {
+   "message": "变量 'first' 已声明但从未使用。未使用的变量应以 '_' 开头。",
+   "code": "eslint(no-unused-vars)",
+   "severity": "warning",
+   "url": "https://oxc.rs/docs/guide/usage/linter/rules/eslint/no-unused-vars.html",
+   "help": "建议移除此声明。",
+   "filename": "data/src/mapMath.ts",
+   "labels": [
+    {
+     "label": "'first' 在此处声明",
+     "span": {
+      "offset": 2381,
+      "length": 5,
+      "line": 66,
+      "column": 9
+     }
+    }
+   ]
+  },
+  {
+   "message": "变量 'zoom' 已声明但从未使用。未使用的变量应以 '_' 开头。",
+   "code": "eslint(no-unused-vars)",
+   "severity": "warning",
+   "url": "https://oxc.rs/docs/guide/usage/linter/rules/eslint/no-unused-vars.html",
+   "help": "建议移除此声明。",
+   "filename": "data/src/mapMath.ts",
+   "labels": [
+    {
+     "label": "'zoom' 在此处声明",
+     "span": {
+      "offset": 2832,
+      "length": 4,
+      "line": 73,
+      "column": 9
+     }
+    }
+   ]
+  },
+  {
+   "message": "变量 'debug' 已声明但从未使用。未使用的变量应以 '_' 开头。",
+   "code": "eslint(no-unused-vars)",
+   "severity": "warning",
+   "url": "https://oxc.rs/docs/guide/usage/linter/rules/eslint/no-unused-vars.html",
+   "help": "建议移除此声明。",
+   "filename": "data/src/mapMath.ts",
+   "labels": [
+    {
+     "label": "'debug' 在此处声明",
+     "span": {
+      "offset": 3558,
+      "length": 5,
+      "line": 89,
+      "column": 9
+     }
+    }
+   ]
+  },
+  {
+   "message": "应为 ===，却看到 ==",
+   "code": "eslint(eqeqeq)",
+   "severity": "error",
+   "url": "https://oxc.rs/docs/guide/usage/linter/rules/eslint/eqeqeq.html",
+   "help": "优先使用 === 运算符",
+   "filename": "data/src/mapMath.ts",
+   "labels": [
+    {
+     "span": {
+      "offset": 2766,
+      "length": 2,
+      "line": 72,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "message": "意外的 `any`。请指定其他类型。",
+   "code": "typescript(no-explicit-any)",
+   "severity": "error",
+   "url": "https://oxc.rs/docs/guide/usage/linter/rules/typescript/no-explicit-any.html",
+   "help": "改用 `unknown`，这样你必须显式且安全地断言类型正确。",
+   "filename": "data/src/mapMath.ts",
+   "labels": [
+    {
+     "span": {
+      "offset": 3537,
+      "length": 3,
+      "line": 88,
+      "column": 79
+     }
+    }
+   ]
+  },
+  {
+   "message": "标识符 'readFileSync' 已导入但从未使用。",
+   "code": "eslint(no-unused-vars)",
+   "severity": "warning",
+   "url": "https://oxc.rs/docs/guide/usage/linter/rules/eslint/no-unused-vars.html",
+   "help": "建议移除此导入。",
+   "filename": "data/src/json-logic.ts",
+   "labels": [
+    {
+     "label": "'readFileSync' 在此处导入",
+     "span": {
+      "offset": 356,
+      "length": 12,
+      "line": 6,
+      "column": 10
+     }
+    }
+   ]
+  },
+  {
+   "message": "意外的 `any`。请指定其他类型。",
+   "code": "typescript(no-explicit-any)",
+   "severity": "error",
+   "url": "https://oxc.rs/docs/guide/usage/linter/rules/typescript/no-explicit-any.html",
+   "help": "改用 `unknown`，这样你必须显式且安全地断言类型正确。",
+   "filename": "data/src/json-logic.ts",
+   "labels": [
+    {
+     "span": {
+      "offset": 1859,
+      "length": 3,
+      "line": 43,
+      "column": 83
+     }
+    }
+   ]
+  },
+  {
+   "message": "应为 ===，却看到 ==",
+   "code": "eslint(eqeqeq)",
+   "severity": "error",
+   "url": "https://oxc.rs/docs/guide/usage/linter/rules/eslint/eqeqeq.html",
+   "help": "优先使用 === 运算符",
+   "filename": "data/src/json-logic.ts",
+   "labels": [
+    {
+     "span": {
+      "offset": 2204,
+      "length": 2,
+      "line": 52,
+      "column": 53
+     }
+    }
+   ]
+  }
+ ],
+ "number_of_files": 2,
+ "number_of_rules": 128,
+ "threads_count": 10,
+ "start_time": 0.01053025
+}

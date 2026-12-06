@@ -1,0 +1,72 @@
+[
+  {
+    "name": "检出代码",
+    "status": "done",
+    "time": "2026-10-10T03:21:04+02:00",
+    "duration": "2s",
+    "facts": {
+      "branch": "main",
+      "sha": "1a68a022fefb4c26ded1dbc0a1aa99d06ab79f87",
+      "host": "build-mini",
+      "path": "~/Projects/orbit"
+    },
+    "detail": "使用了检出目录当前的分支。请求里写的是 feat/399，但没有切换到该分支。",
+    "evidence": "git -C ~/Projects/orbit rev-parse --abbrev-ref HEAD → main"
+  },
+  {
+    "name": "在 build-mini 上构建",
+    "status": "done",
+    "time": "2026-10-10T03:25:20+02:00",
+    "duration": "4m 14s",
+    "facts": {
+      "branch": "main",
+      "sha": "1a68a022fefb4c26ded1dbc0a1aa99d06ab79f87",
+      "build": "2811",
+      "version": "1.4.0",
+      "artifact": "Orbit.ipa",
+      "digest": "sha256:7c41f0d29b8e3a65c1f4e0a97d23b6c58e1f92a4d07b3c6e85f1a2d9c04b7e31",
+      "host": "build-mini"
+    },
+    "evidence": "data/provenance/xcodebuild-2811.log"
+  },
+  {
+    "name": "传输到 dev-laptop",
+    "status": "done",
+    "time": "2026-10-10T03:25:41+02:00",
+    "duration": "19s",
+    "facts": {
+      "artifact": "Orbit.ipa",
+      "digest": "sha256:7c41f0d29b8e3a65c1f4e0a97d23b6c58e1f92a4d07b3c6e85f1a2d9c04b7e31",
+      "host": "dev-laptop",
+      "path": "/tmp/orbit-2811/Orbit.ipa"
+    }
+  },
+  {
+    "name": "在 iPhone 上安装",
+    "status": "done",
+    "time": "2026-10-10T03:27:19+02:00",
+    "duration": "1m 36s",
+    "facts": {
+      "branch": "main",
+      "sha": "1a68a02",
+      "build": "2811",
+      "version": "1.4.0",
+      "device": "Sam's iPhone 15 Pro",
+      "udid": "00008130-0011223344556677",
+      "host": "dev-laptop"
+    },
+    "detail": "覆盖安装了现有应用，应用数据保留。",
+    "evidence": "data/provenance/devicectl-install.json"
+  },
+  {
+    "name": "启动",
+    "status": "done",
+    "time": "2026-10-10T03:27:27+02:00",
+    "duration": "6s",
+    "facts": {
+      "build": "2811",
+      "device": "Sam's iPhone 15 Pro"
+    },
+    "evidence": "devicectl device process launch：pid 1873，5 秒后仍在运行"
+  }
+]

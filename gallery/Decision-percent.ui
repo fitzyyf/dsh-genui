@@ -1,0 +1,10 @@
+Decision([
+  {name: "Cloudflare Workers", scores: {"延迟": 9, "成本": 8, "Node 兼容性": 6, "厂商锁定": 5}},
+  {name: "Fly.io", scores: {"延迟": 7, "成本": 6, "Node 兼容性": 10, "厂商锁定": 8}},
+  {name: "AWS Lambda", scores: {"延迟": 5, "成本": 7, "Node 兼容性": 9, "厂商锁定": 4}}
+], [
+  {name: "延迟", weight: 40},
+  {name: "成本", weight: 25},
+  {name: "Node 兼容性", weight: 25},
+  {name: "厂商锁定", weight: 10}
+])

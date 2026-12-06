@@ -1,0 +1,5 @@
+$name = "orbit-web"
+Card("新建项目", [
+  Input($name, label: "项目名称", placeholder: "my-app"),
+  Text("将部署到 **" + $name + ".workers.dev**。")
+])

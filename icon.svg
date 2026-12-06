@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Inline UI">
+  <rect x="4" y="7" width="40" height="34" rx="8" fill="#1F6FEB"/>
+  <rect x="10" y="14" width="17" height="4" rx="2" fill="#FFFFFF" opacity="0.95"/>
+  <rect x="10" y="22" width="10" height="12" rx="3" fill="#FFFFFF" opacity="0.95"/>
+  <rect x="24" y="22" width="14" height="5" rx="2.5" fill="#FFFFFF" opacity="0.7"/>
+  <rect x="24" y="30" width="9" height="4" rx="2" fill="#FFFFFF" opacity="0.7"/>
+</svg>

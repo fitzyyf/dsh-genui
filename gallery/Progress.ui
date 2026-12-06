@@ -1,0 +1,4 @@
+Card("迁移", [
+  Progress(68, label: "已复制的行", tone: "info"),
+  Progress(3, max: 12, label: "已校验的表")
+])

@@ -1,0 +1,7 @@
+Card("三次截图的对比", [
+  Compare([
+    {src: "data/compare/status-before.png", label: "已批准", meta: {theme: "light", viewport: "760 px"}},
+    {src: "data/compare/status-after.png", label: "回归", meta: {theme: "light", viewport: "760 px"}, note: "改了一个值"},
+    {src: "data/compare/status-rerender.png", label: "已修复", meta: {theme: "light", viewport: "760 px"}, note: "从已批准的状态重新渲染"}
+  ])
+])

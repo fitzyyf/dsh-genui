@@ -1,0 +1,4 @@
+Card("按宽高比缩放图片", [
+  Text("给盒子设置 `aspect-ratio` 和宽度，高度会自动跟随。"),
+  Sources(["https://developer.mozilla.org/en-US/docs/Web/CSS/aspect-ratio", "https://www.w3.org/TR/css-sizing-4/", "https://web.dev/articles/aspect-ratio"])
+])

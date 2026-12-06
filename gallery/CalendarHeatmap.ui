@@ -1,0 +1,4 @@
+days = Load("data/activity.json")
+Card("贡献", [
+  CalendarHeatmap(days, label: "过去一年的提交")
+])

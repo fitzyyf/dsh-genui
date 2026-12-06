@@ -1,0 +1,10 @@
+$mood = "meadow"
+Card("给落地页挑一种氛围", [
+  OptionCards($mood, [
+    {value: "sky", title: "开阔天空", detail: "安静通透，留得出文案的位置", image: "images/option-sky.webp"},
+    {value: "hilltop", title: "山顶", detail: "用地平线做安静的分隔", image: "images/option-hilltop.webp"},
+    {value: "meadow", title: "草地", detail: "暖而繁密；文案需要垫一层底色", image: "images/option-meadow.webp"},
+    {value: "flowers", title: "野花", detail: "近景，活泼", image: "images/option-flowers.webp"}
+  ]),
+  Button("用 " + $mood, Send("首屏用 " + $mood + " 这张图"))
+])

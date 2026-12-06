@@ -1,0 +1,6 @@
+Card("草甸山周边", [
+  Entity("草甸山营地", kind: "place", image: "images/golden-hour.webp", facts: {"距离": "12 km", "营位": 40, "开放": "4 月至 10 月", "淋浴": "热水，免费"}, url: "https://example.com/meadow-hill", note: "山谷上方开阔的草坡；晚上 10 点后很安静。8 月适用[预订规则](https://example.com/meadow-hill/rules)。"),
+  Entity("Ana Ruiz", kind: "person", facts: {"角色": "巡护员", "带路": "每周六 6:00"}, note: "从营地大门带队走清晨观景路线。"),
+  Entity("山谷骑行俱乐部", kind: "org", url: "https://example.com/club", note: "周末集体骑行；欢迎外来车友。"),
+  Entity("步道地图", kind: "link", url: "https://example.com/trail-map.pdf")
+])

@@ -1,0 +1,9 @@
+Plan([
+  {title: "在 safeGet 里处理 429 和 Retry-After", detail: "返回需要等待的时长而不是报错，上限 60 秒；其他 4xx 仍算错误。", files: ["web/net.ts:180"], risk: "medium", estimate: "2h"},
+  {title: "把全局限流换成按主机名的令牌桶", detail: "Commons 10/s，Photon 1/s（替代 `GEOCODE_SPACING_MS`），OSM 瓦片并发 2 个。", files: ["web/lookups.ts:48", "web/lookups.ts:27"], risk: "medium", estimate: "3h"},
+  {title: "让搜索、地理编码和瓦片请求都走它", files: ["web/lookups.ts:198", "web/lookups.ts:222", "web/lookups.ts:246"], risk: "low", estimate: "1h"},
+  {title: "429 不进缓存", detail: "被限流的未命中不能当成真的未命中缓存一天。", files: ["web/cache.ts"], risk: "high", estimate: "1h"},
+  {title: "在 Map 和 ImageSearch 里显示「已限流，正在重试」", files: ["ui/components/Map.tsx", "ui/components/webMedia.tsx"], risk: "low", estimate: "2h", optional: true},
+  {title: "测试：用假计时器验证令牌桶节奏、Retry-After 解析", files: ["web/web.test.ts"], risk: "low", estimate: "1.5h"},
+  {title: "在 README 里写清限流规则", files: ["README.md:94"], estimate: "20m"}
+], submit: "批准计划", comments: true, editable: true)

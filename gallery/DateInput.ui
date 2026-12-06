@@ -1,0 +1,5 @@
+$launch = "2026-10-27"
+Card("选择发布日期", [
+  DateInput($launch, label: "发布"),
+  Button("安排在 " + $launch, Send("把发布安排在 " + $launch), variant: "primary")
+])

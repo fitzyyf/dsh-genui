@@ -1,0 +1,8 @@
+Card("60 美元以内的骑行配件", [
+  Text("夜间通勤的三件推荐。点一个看详情。"),
+  Grid([
+    Entity("Shackle 13 U 型锁", kind: "product", image: "images/u-lock.svg", facts: {"价格": "$54", "重量": "1.1 kg", "评分": "4.7", "锁梁": "13 mm 淬硬钢", "钥匙": 3}, url: "https://example.com/shackle-13", note: "多数车架加后轮都能锁；三件里**最结实**的一件。"),
+    Entity("Halo 800 前灯", kind: "product", image: "images/front-light.svg", facts: {"价格": "$39", "亮度": "800 lm", "续航": "强光 2 小时", "充电": "USB-C"}, url: "https://example.com/halo-800", note: "没路灯的路也够亮；光斑有截止线，不会晃到司机。"),
+    Entity("Ding 黄铜车铃", kind: "product", image: "images/bell.svg", facts: {"价格": "$18", "重量": "45 g"}, url: "https://example.com/ding", note: "一声清响，车流里也听得见。")
+  ])
+])

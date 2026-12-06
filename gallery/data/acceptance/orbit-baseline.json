@@ -1,0 +1,163 @@
+{
+  "title": "基线：档位 × 平台 × 引擎",
+  "columns": [
+    "iPhone · Whisper",
+    "iPhone · LiteRT",
+    "Mac · Whisper",
+    "Mac · LiteRT",
+    "模拟器 · Whisper",
+    "模拟器 · LiteRT"
+  ],
+  "criteria": [
+    {
+      "name": "第 1 档延迟基线",
+      "detail": "已记录配对的基线测量",
+      "cells": {
+        "iPhone · Whisper": {
+          "status": "blocked",
+          "note": "操作主机无法连到任何真机。",
+          "needs": "把 iPhone 连接到操作主机，并保持解锁状态",
+          "run": "基线第 1 轮"
+        },
+        "iPhone · LiteRT": {
+          "status": "blocked",
+          "note": "操作主机无法连到任何真机。",
+          "needs": "把 iPhone 连接到操作主机，并保持解锁状态",
+          "run": "基线第 1 轮"
+        },
+        "Mac · Whisper": {
+          "status": "captureBlocked",
+          "note": "缺少采集用的固定数据，因此没有测到延迟。",
+          "run": "基线第 1 轮"
+        },
+        "Mac · LiteRT": {
+          "status": "captureBlocked",
+          "note": "缺少采集用的固定数据，因此没有测到延迟。",
+          "run": "基线第 1 轮"
+        },
+        "模拟器 · Whisper": {
+          "status": "blocked",
+          "note": "操作端没有可用的模拟器会话。",
+          "run": "基线第 1 轮"
+        },
+        "模拟器 · LiteRT": {
+          "status": "blocked",
+          "note": "LiteRT 模型没有为模拟器准备。",
+          "run": "基线第 1 轮"
+        }
+      }
+    },
+    {
+      "name": "第 2 档延迟基线",
+      "detail": "已记录配对的基线测量",
+      "cells": {
+        "iPhone · Whisper": {
+          "status": "blocked",
+          "note": "操作主机无法连到任何真机。",
+          "needs": "把 iPhone 连接到操作主机，并保持解锁状态",
+          "run": "基线第 1 轮"
+        },
+        "iPhone · LiteRT": {
+          "status": "blocked",
+          "note": "操作主机无法连到任何真机。",
+          "needs": "把 iPhone 连接到操作主机，并保持解锁状态",
+          "run": "基线第 1 轮"
+        },
+        "Mac · Whisper": {
+          "status": "captureBlocked",
+          "note": "缺少采集用的固定数据，因此没有测到延迟。",
+          "run": "基线第 1 轮"
+        },
+        "Mac · LiteRT": {
+          "status": "captureBlocked",
+          "note": "缺少采集用的固定数据，因此没有测到延迟。",
+          "run": "基线第 1 轮"
+        },
+        "模拟器 · Whisper": {
+          "status": "blocked",
+          "note": "操作端没有可用的模拟器会话。",
+          "run": "基线第 1 轮"
+        },
+        "模拟器 · LiteRT": {
+          "status": "blocked",
+          "note": "LiteRT 模型没有为模拟器准备。",
+          "run": "基线第 1 轮"
+        }
+      }
+    },
+    {
+      "name": "第 3 档延迟基线",
+      "detail": "已记录配对的基线测量",
+      "cells": {
+        "iPhone · Whisper": {
+          "status": "blocked",
+          "note": "操作主机无法连到任何真机。",
+          "needs": "把 iPhone 连接到操作主机，并保持解锁状态",
+          "run": "基线第 1 轮"
+        },
+        "iPhone · LiteRT": {
+          "status": "blocked",
+          "note": "操作主机无法连到任何真机。",
+          "needs": "把 iPhone 连接到操作主机，并保持解锁状态",
+          "run": "基线第 1 轮"
+        },
+        "Mac · Whisper": {
+          "status": "captureBlocked",
+          "note": "缺少采集用的固定数据，因此没有测到延迟。",
+          "run": "基线第 1 轮"
+        },
+        "Mac · LiteRT": {
+          "status": "captureBlocked",
+          "note": "缺少采集用的固定数据，因此没有测到延迟。",
+          "run": "基线第 1 轮"
+        },
+        "模拟器 · Whisper": {
+          "status": "blocked",
+          "note": "操作端没有可用的模拟器会话。",
+          "run": "基线第 1 轮"
+        },
+        "模拟器 · LiteRT": {
+          "status": "blocked",
+          "note": "LiteRT 模型没有为模拟器准备。",
+          "run": "基线第 1 轮"
+        }
+      }
+    },
+    {
+      "name": "第 4 档延迟基线",
+      "detail": "已记录配对的基线测量",
+      "cells": {
+        "iPhone · Whisper": {
+          "status": "blocked",
+          "note": "第 4 档的固定数据还没有编写。",
+          "run": "基线第 1 轮"
+        },
+        "iPhone · LiteRT": {
+          "status": "blocked",
+          "note": "第 4 档的固定数据还没有编写。",
+          "run": "基线第 1 轮"
+        },
+        "Mac · Whisper": {
+          "status": "blocked",
+          "note": "第 4 档的固定数据还没有编写。",
+          "run": "基线第 1 轮"
+        },
+        "Mac · LiteRT": {
+          "status": "blocked",
+          "note": "第 4 档的固定数据还没有编写。",
+          "run": "基线第 1 轮"
+        },
+        "模拟器 · Whisper": {
+          "status": "blocked",
+          "note": "第 4 档的固定数据还没有编写。",
+          "run": "基线第 1 轮"
+        },
+        "模拟器 · LiteRT": {
+          "status": "blocked",
+          "note": "第 4 档的固定数据还没有编写。",
+          "run": "基线第 1 轮"
+        }
+      }
+    }
+  ]
+}

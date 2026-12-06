@@ -1,0 +1,419 @@
+[
+  {
+    "assignees": [],
+    "author": {
+      "id": "MDQ6VXNlcjIxMDE0MA==",
+      "is_bot": false,
+      "login": "lukesandberg",
+      "name": "Luke Sandberg"
+    },
+    "isDraft": true,
+    "labels": [
+      {
+        "name": "Turbopack",
+        "color": "FF1E56"
+      },
+      {
+        "name": "创建者：Turbopack 团队",
+        "color": "000000"
+      }
+    ],
+    "number": 99968,
+    "state": "OPEN",
+    "title": "turbopack-node：把子进程 IPC 帧解析改为线性处理",
+    "updatedAt": "2026-10-10T00:09:51Z",
+    "url": "https://github.com/vercel/next.js/pull/99968"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "MDQ6VXNlcjE4MDQwNA==",
+      "is_bot": false,
+      "login": "bgw",
+      "name": "Benjamin Woodruff ‮"
+    },
+    "isDraft": false,
+    "labels": [
+      {
+        "name": "Turbopack",
+        "color": "FF1E56"
+      },
+      {
+        "name": "创建者：Turbopack 团队",
+        "color": "000000"
+      },
+      {
+        "name": "测试",
+        "color": "ededed"
+      }
+    ],
+    "number": 99966,
+    "state": "OPEN",
+    "title": "Turbopack：用 imagesize crate 正确计算 AVIF 图片尺寸（仍不做优化或编码）",
+    "updatedAt": "2026-10-10T00:11:33Z",
+    "url": "https://github.com/vercel/next.js/pull/99966"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "MDQ6VXNlcjIxMDE0MA==",
+      "is_bot": false,
+      "login": "lukesandberg",
+      "name": "Luke Sandberg"
+    },
+    "isDraft": true,
+    "labels": [
+      {
+        "name": "文档",
+        "color": "C2E0C6"
+      },
+      {
+        "name": "Turbopack",
+        "color": "FF1E56"
+      },
+      {
+        "name": "创建者：Turbopack 团队",
+        "color": "000000"
+      },
+      {
+        "name": "测试",
+        "color": "ededed"
+      }
+    ],
+    "number": 99965,
+    "state": "OPEN",
+    "title": "Turbopack：在 new URL() 上支持 turbopackIgnore，并跳过 node_modules 中部分动态的 URL",
+    "updatedAt": "2026-10-09T23:56:46Z",
+    "url": "https://github.com/vercel/next.js/pull/99965"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "MDQ6VXNlcjE4MDQwNA==",
+      "is_bot": false,
+      "login": "bgw",
+      "name": "Benjamin Woodruff ‮"
+    },
+    "isDraft": false,
+    "labels": [
+      {
+        "name": "类型：next",
+        "color": "f6aff7"
+      },
+      {
+        "name": "Turbopack",
+        "color": "FF1E56"
+      },
+      {
+        "name": "创建者：Turbopack 团队",
+        "color": "000000"
+      }
+    ],
+    "number": 99964,
+    "state": "OPEN",
+    "title": "Turbopack：移除 webp 功能开关，始终启用 webp 构建",
+    "updatedAt": "2026-10-09T23:40:08Z",
+    "url": "https://github.com/vercel/next.js/pull/99964"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "MDQ6VXNlcjc1NTg0NA==",
+      "is_bot": false,
+      "login": "wbinnssmith",
+      "name": "Will Binns-Smith"
+    },
+    "isDraft": true,
+    "labels": [
+      {
+        "name": "类型：next",
+        "color": "f6aff7"
+      },
+      {
+        "name": "Turbopack",
+        "color": "FF1E56"
+      },
+      {
+        "name": "创建者：Turbopack 团队",
+        "color": "000000"
+      },
+      {
+        "name": "测试",
+        "color": "ededed"
+      }
+    ],
+    "number": 99963,
+    "state": "OPEN",
+    "title": "修复 Turbopack CSS 热更新首次加载的竞态",
+    "updatedAt": "2026-10-09T21:56:06Z",
+    "url": "https://github.com/vercel/next.js/pull/99963"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "MDQ6VXNlcjc1NTg0NA==",
+      "is_bot": false,
+      "login": "wbinnssmith",
+      "name": "Will Binns-Smith"
+    },
+    "isDraft": true,
+    "labels": [
+      {
+        "name": "类型：next",
+        "color": "f6aff7"
+      },
+      {
+        "name": "Turbopack",
+        "color": "FF1E56"
+      },
+      {
+        "name": "创建者：Turbopack 团队",
+        "color": "000000"
+      },
+      {
+        "name": "测试",
+        "color": "ededed"
+      }
+    ],
+    "number": 99962,
+    "state": "OPEN",
+    "title": "一次完成构建与分析",
+    "updatedAt": "2026-10-09T23:33:06Z",
+    "url": "https://github.com/vercel/next.js/pull/99962"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "MDQ6VXNlcjE4MDQwNA==",
+      "is_bot": false,
+      "login": "bgw",
+      "name": "Benjamin Woodruff ‮"
+    },
+    "isDraft": false,
+    "labels": [
+      {
+        "name": "创建者：Turbopack 团队",
+        "color": "000000"
+      }
+    ],
+    "number": 99960,
+    "state": "OPEN",
+    "title": "把 pnpm 存储复制到 tmpfs 供测试夹具使用",
+    "updatedAt": "2026-10-09T23:52:12Z",
+    "url": "https://github.com/vercel/next.js/pull/99960"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "MDQ6VXNlcjE4MDQwNA==",
+      "is_bot": false,
+      "login": "bgw",
+      "name": "Benjamin Woodruff ‮"
+    },
+    "isDraft": false,
+    "labels": [
+      {
+        "name": "字体（next/font）",
+        "color": "0D3A54"
+      },
+      {
+        "name": "创建者：Turbopack 团队",
+        "color": "000000"
+      }
+    ],
+    "number": 99959,
+    "state": "MERGED",
+    "title": "把 Corepack 升级到 0.34.7",
+    "updatedAt": "2026-10-09T23:15:33Z",
+    "url": "https://github.com/vercel/next.js/pull/99959"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "MDQ6VXNlcjE4MDQwNA==",
+      "is_bot": false,
+      "login": "bgw",
+      "name": "Benjamin Woodruff ‮"
+    },
+    "isDraft": false,
+    "labels": [
+      {
+        "name": "创建者：Turbopack 团队",
+        "color": "000000"
+      }
+    ],
+    "number": 99958,
+    "state": "MERGED",
+    "title": "把 Turborepo 升级到 2.11.7",
+    "updatedAt": "2026-10-09T23:15:32Z",
+    "url": "https://github.com/vercel/next.js/pull/99958"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "MDQ6VXNlcjE4MDQwNA==",
+      "is_bot": false,
+      "login": "bgw",
+      "name": "Benjamin Woodruff ‮"
+    },
+    "isDraft": false,
+    "labels": [
+      {
+        "name": "创建者：Turbopack 团队",
+        "color": "000000"
+      }
+    ],
+    "number": 99957,
+    "state": "MERGED",
+    "title": "规范化 pnpm 存储缓存键",
+    "updatedAt": "2026-10-09T23:15:31Z",
+    "url": "https://github.com/vercel/next.js/pull/99957"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "MDQ6VXNlcjIxMDE0MA==",
+      "is_bot": false,
+      "login": "lukesandberg",
+      "name": "Luke Sandberg"
+    },
+    "isDraft": false,
+    "labels": [
+      {
+        "name": "Turbopack",
+        "color": "FF1E56"
+      },
+      {
+        "name": "创建者：Turbopack 团队",
+        "color": "000000"
+      }
+    ],
+    "number": 99955,
+    "state": "OPEN",
+    "title": "[turbopack] 从快照中移除按分片的修改计数",
+    "updatedAt": "2026-10-09T23:44:39Z",
+    "url": "https://github.com/vercel/next.js/pull/99955"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "U_kgDOBciXVg",
+      "is_bot": false,
+      "login": "frederikvonsperling",
+      "name": "Frederik von Sperling"
+    },
+    "isDraft": false,
+    "labels": [
+      {
+        "name": "示例",
+        "color": "ecffaf"
+      }
+    ],
+    "number": 99953,
+    "state": "OPEN",
+    "title": "examples(panda-css)：在 `examples/panda-css` 中把 PandaCSS 升级到 v2",
+    "updatedAt": "2026-10-09T19:49:12Z",
+    "url": "https://github.com/vercel/next.js/pull/99953"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "MDQ6VXNlcjY2OTAxMjI4",
+      "is_bot": false,
+      "login": "aurorascharff",
+      "name": "Aurora Scharff"
+    },
+    "isDraft": true,
+    "labels": [
+      {
+        "name": "文档",
+        "color": "C2E0C6"
+      }
+    ],
+    "number": 99952,
+    "state": "OPEN",
+    "title": "docs：更新 Cache Components 的生产环境检查清单",
+    "updatedAt": "2026-10-09T19:46:15Z",
+    "url": "https://github.com/vercel/next.js/pull/99952"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "MDQ6VXNlcjE4MDQwNA==",
+      "is_bot": false,
+      "login": "bgw",
+      "name": "Benjamin Woodruff ‮"
+    },
+    "isDraft": false,
+    "labels": [
+      {
+        "name": "Turbopack",
+        "color": "FF1E56"
+      },
+      {
+        "name": "创建者：Turbopack 团队",
+        "color": "000000"
+      }
+    ],
+    "number": 99951,
+    "state": "MERGED",
+    "title": "Turbopack：模块解析时忽略 realpath 错误，与 node 的行为保持一致",
+    "updatedAt": "2026-10-09T20:09:08Z",
+    "url": "https://github.com/vercel/next.js/pull/99951"
+  },
+  {
+    "assignees": [],
+    "author": {
+      "id": "MDQ6VXNlcjI2MDc2OTM=",
+      "is_bot": false,
+      "login": "avens19",
+      "name": "Andrew Ovens"
+    },
+    "isDraft": false,
+    "labels": [
+      {
+        "name": "类型：next",
+        "color": "f6aff7"
+      },
+      {
+        "name": "测试",
+        "color": "ededed"
+      }
+    ],
+    "number": 99950,
+    "state": "OPEN",
+    "title": "fix：修复自定义输出目录下独立包的检测",
+    "updatedAt": "2026-10-09T17:15:28Z",
+    "url": "https://github.com/vercel/next.js/pull/99950"
+  },
+  {
+    "assignees": [
+      {
+        "id": "MDQ6VXNlcjEyMjkyMDQ3",
+        "login": "eps1lon",
+        "name": "Sebastian \"Sebbie\" Silbermann",
+        "databaseId": 12292047
+      }
+    ],
+    "author": {
+      "is_bot": true,
+      "login": "app/next-js-bot"
+    },
+    "isDraft": false,
+    "labels": [
+      {
+        "name": "类型：next",
+        "color": "f6aff7"
+      },
+      {
+        "name": "类型：react-sync",
+        "color": "ededed"
+      }
+    ],
+    "number": 99949,
+    "state": "OPEN",
+    "title": "把 React 从 `b618bbb4-20261007` 升级到 `b618bbb4-20261007`",
+    "updatedAt": "2026-10-09T17:14:35Z",
+    "url": "https://github.com/vercel/next.js/pull/99949"
+  }
+]

@@ -1,0 +1,8 @@
+Card("服务", [
+  Grid([
+    Card("API", [Badge("健康", tone: "good"), Text("p95 120 ms")]),
+    Card("工作进程", [Badge("Degraded", tone: "warn"), Text("Queue 4.2k")]),
+    Card("Search", [Badge("健康", tone: "good"), Text("p95 40 ms")]),
+    Card("Billing", [Badge("Down", tone: "bad"), Text("Since 09:12")])
+  ], columns: 2)
+])

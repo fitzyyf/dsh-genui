@@ -1,0 +1,3 @@
+# Build output; `npm run build` writes index.js and client.js from src/.
+dist/
+node_modules/

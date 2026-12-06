@@ -1,0 +1,11 @@
+Findings({
+  game: "贪吃蛇",
+  verdict: "ship",
+  findings: [
+    {severity: "P2", area: "动效", issue: "开启减少动态效果后，食物仍持续脉动缩放", evidence: "模拟 `prefers-reduced-motion: reduce`：食物仍在脉动。", fix: "开启减少动态效果时，把脉动换成静态圆环。"},
+    {severity: "P2", area: "输入", issue: "Escape 关掉抽屉，但游戏仍停在暂停状态", evidence: "只用键盘，1440×900：Escape 关掉了抽屉；之后方向键没反应，按空格才恢复。", fix: "如果抽屉曾暂停游戏，关闭抽屉时恢复运行。"},
+    {severity: "P2", area: "布局", issue: "横屏时分数折成两行", evidence: "844×390：分数超过 999 后折到标签下面。", fix: "用等宽数字，并让分数保持一行。"},
+    {severity: "P2", area: "焦点", issue: "重新开始按钮没有可见的焦点环", evidence: "游戏结束后用 Tab 移到「重新开始」，看不到焦点指示。", fix: "重新开始按钮使用外壳的焦点环。"},
+    {severity: "P2", area: "渲染", issue: "设备像素比为小数时网格线闪烁", evidence: "Chrome 缩放 110%：蛇移动时场地网格线闪烁。", fix: "把网格线对齐到设备像素。"}
+  ]
+}, "贪吃蛇评审")

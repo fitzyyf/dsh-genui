@@ -1,0 +1,5 @@
+$accent = "#2563EB"
+Card("选择强调色", [
+  Swatches(["#2563EB", {value: "oklch(0.62 0.17 150)", name: "叶绿"}, {value: "rebeccapurple", name: "紫"}, {value: "#E11D48", name: "玫红"}, {value: "#F59E0B", name: "琥珀"}], $accent),
+  Button("使用这个强调色", Send("用 " + $accent + " 作为强调色"))
+])

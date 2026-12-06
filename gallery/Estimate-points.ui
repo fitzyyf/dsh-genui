@@ -1,0 +1,6 @@
+Estimate([
+  {title: "用 GitHub 登录（OAuth）", low: 3, likely: 5, high: 8},
+  {title: "通过邮件邀请团队成员", low: 2, likely: 3, high: 5},
+  {title: "账单页面（Stripe 门户）", low: 5, likely: 8, high: 13},
+  {title: "导出审计日志", low: 8, likely: 5, high: 3}
+], "pts")

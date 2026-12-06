@@ -1,0 +1,5 @@
+$tags = ["bug", "upload"]
+Card("这个 issue 的标签", [
+  ListEditor($tags, label: "标签", placeholder: "添加标签"),
+  Button("应用标签", Send("给这个 issue 打标签：" + $tags.join(", ")))
+])

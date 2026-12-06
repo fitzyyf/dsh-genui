@@ -1,0 +1,14 @@
+Acceptance({title: "等待名单：上线", criteria: [
+  {name: "邮件服务商双重验证已开启", status: "passed", by: "负责人", at: "2026-10-08", method: "退出后重新登录，要求输入验证码"},
+  {name: "/api/waitlist 的限流规则已生效", status: "verified", by: "智能体", at: "2026-10-08", method: "同一台机器快速发起 12 次 curl", run: "rule 3c8d09ea", note: "10 秒内的第 11–14 次请求返回 429，其他路径不受影响，10 秒后恢复。", evidence: {url: "https://developers.cloudflare.com/waf/rate-limiting-rules/", label: "Cloudflare：限流规则"}},
+  {name: "12 个加入流程状态满足 WCAG 2.2 AA", status: "passed", by: "智能体", method: "axe-core 4.10.3", note: "修正标题层级、区块间距和置灰的错误文字后，0 处违规。", evidence: "docs/evidence/waitlist-a11y-2026-10-08.md"},
+  {name: "邮件服务商 webhook：营销邮件与硬退信", status: "done", by: "负责人", at: "2026-10-08", run: "ids 5104417, 5104418", note: "已按这两个 id 勾选；验证步骤的结果（不带请求头的 POST 返回 401）没有记录。"},
+  {name: "发信域名 orbit.example.com 已认证", status: "unverified", by: "智能体", note: "邮件服务商的 API 显示域名已认证。要等一封来自 hello@orbit.example.com 的测试邮件到达，这一项才算完成。"},
+  {name: "首屏主操作就地打开邮箱输入框", status: "未测试", note: "主操作在 2026-10-08 改过；浏览器冒烟测试早于这次改动，必须重跑。happy-dom 只覆盖焦点交接。", evidence: "src/website/waitlist.test.ts"},
+  {name: "人工用读屏软件走一遍加入流程", status: "pending", needs: "用 VoiceOver 走一遍加入流程", note: "axe-core 审计是自动化的；人工走查由负责人完成。"},
+  {name: "公开的 TestFlight 链接已关闭或限制人数", needs: "在 App Store Connect 关闭公开链接，或设置测试人数上限", note: "链接公开且不限人数时，拿到链接的人都能跳过等待名单。", evidence: {url: "https://developer.apple.com/help/app-store-connect/test-a-beta-version/invite-external-testers", label: "Apple：邀请外部测试员"}},
+  {name: "法务复核不做二次确认的同意流程", status: "pending", needs: "把 docs/compliance/ 和法律备忘录发给法务"},
+  {name: "发布周的邮件方案", status: "待定", note: "继续用 Free 档，接受欢迎邮件排队（最多约一天）；或升级到 Starter 档，覆盖预计峰值。"},
+  {name: "从生产环境部署并对线上站点做冒烟测试", status: "未测试", method: "npm run smoke -- https://orbit.example.com", note: "等上面几个负责人步骤完成。"},
+  {name: "推广活动的匿名统计", status: "blocked", required: false, note: "发信人和域名都已认证，保存仍报「邮箱未验证」；负责人正在联系邮件服务商支持。首轮邮件推广前不需要这一项。"}
+]})

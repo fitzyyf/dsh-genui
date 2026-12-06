@@ -1,0 +1,4 @@
+Compare([
+  {src: "data/compare/status-before.png", label: "已批准的渲染", meta: {viewport: "760 px", theme: "light", scale: "1x", captured: "2026-10-10"}, note: "BB 渲染的状态示例"},
+  {src: "data/compare/status-after.png", label: "本次构建", meta: {viewport: "760 px", theme: "light", scale: "1x", captured: "2026-10-10"}, note: "改动一处后的同一面板"}
+])

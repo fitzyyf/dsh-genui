@@ -1,0 +1,5 @@
+Card("环境", [
+  Row([Icon("Cloud", tone: "good"), Text("生产环境：正常")]),
+  Row([Icon("AlertTriangle", tone: "warn"), Text("Staging: slow")]),
+  Row([Icon("X", tone: "bad"), Text("Preview: down")])
+])

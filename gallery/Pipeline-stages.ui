@@ -1,0 +1,13 @@
+Pipeline({name: "部署 web", branch: "release/2.4", sha: "9f1c2ab", stages: [
+  {name: "构建", status: "passed", duration: "1m 12s"},
+  {name: "测试", status: "failed", jobs: [
+    {name: "单元测试", status: "passed", duration: "2m 10s"},
+    {name: "e2e (chromium)", status: "failed", duration: "4m 02s", steps: [
+      {name: "安装浏览器", status: "passed", duration: "38s"},
+      {name: "运行 playwright", status: "failed", duration: "3m 20s", message: "3 项失败：checkout.spec.ts › 用已保存的卡付款"},
+      {name: "上传报告", status: "passed", duration: "4s"}
+    ]},
+    {name: "lint", status: "passed", duration: "48s"}
+  ]},
+  {name: "部署", status: "skipped"}
+]})

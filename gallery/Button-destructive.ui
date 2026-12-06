@@ -1,0 +1,4 @@
+Card("分支已合并", [
+  Button("删除分支", Send("删除这个分支"), variant: "destructive", icon: "Trash2"),
+  Button("保留分支", Send("保留这个分支"), variant: "secondary")
+])

@@ -1,0 +1,16 @@
+Card("自行车怎么动起来", [
+  Diagram(`flowchart LR
+  pedals[脚踏] --> crank[牙盘组]
+  crank --> chain[链条]
+  chain --> cassette[飞轮]
+  cassette --> wheel[后轮]
+  shifter[指拨] -.-> derailleur[后拨链器]
+  derailleur -.-> chain`, {
+    pedals: "腿踩**脚踏**；每转一整圈，曲柄也跟着转一圈。",
+    crank: "**牙盘组**把你的踩踏变成转动。牙盘越大，每圈走得越远，也越费力。",
+    chain: [Text("**链条**把牙盘的转动力传到后飞轮。"), Callout("链条干了会白费几瓦功率，还会加快飞轮磨损。", "warn")],
+    cassette: "**飞轮**是后轮上叠起来的齿轮组。齿轮越小，档位越高。",
+    derailleur: "**后拨链器**在你换档时把链条横向推到另一个齿轮上。",
+    shifter: "车把上的**指拨**拉动或放松线缆，后拨链器随之移动。"
+  })
+])

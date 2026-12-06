@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "title": "Inline UI",
+    "description": "Agents answer with charts, diagrams, maps, plans and forms rendered inline in Chat.",
+    "detail": "docs/MANUAL.md"
+  },
+  "panel": "Inline UI",
+  "gallery": {
+    "title": "Inline UI gallery",
+    "subtitle": "{components} components · {examples} worked examples",
+    "browse": "Browse",
+    "playground": "Playground",
+    "search": "Search {count} components, e.g. Chart, Map, Decision",
+    "noMatch": "No component matches “{query}”.",
+    "noExample": "No worked example ships for {name}. Write one in a reply with a ui block.",
+    "reading": "Reading example…",
+    "playgroundHint": "Edit the spec and interact with the live preview.",
+    "wouldSend": "A reply button would send: {text}"
+  },
+  "card": {
+    "building": "Building UI…",
+    "broken": "This UI couldn't be rendered",
+    "source": "Source",
+    "hideSource": "Hide source",
+    "specSource": "Spec source",
+    "copied": "Copied",
+    "sourceCopied": "Source copied",
+    "copyFailed": "Could not copy",
+    "warnings": "{count} warnings",
+    "warning": "1 warning"
+  }
+}

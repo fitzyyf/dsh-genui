@@ -1,0 +1,8 @@
+Benchmark([
+  {name: "呈现帧率，暂存复用关 → 开", before: 112.583, after: 114.88, unit: "fps", better: "higher", context: {device: "iPhone", thermal: "正常", workload: "重放 tick 147–347", build: "同一二进制包"}},
+  {name: "p99 呈现节奏，暂存复用关 → 开", before: 16.67, after: 16.67, unit: "ms", context: {device: "iPhone", thermal: "正常", workload: "重放 tick 147–347", build: "同一二进制包"}},
+  {name: "渲染帧率，请求 60 → 120 Hz", before: [58.19, 58.04], after: [70.13, 67.9], unit: "fps", better: "higher", varies: "display", context: {device: "iPhone", workload: "匹配重放"}, contextBefore: {display: "60 Hz"}, contextAfter: {display: "120 Hz"}},
+  {name: "p95 帧耗时，请求 60 → 120 Hz", before: [18.43, 18.49], after: [22.36, 25.01], unit: "ms", varies: "display", context: {device: "iPhone", workload: "匹配重放"}, contextBefore: {display: "60 Hz"}, contextAfter: {display: "120 Hz"}},
+  {name: "交付帧率，二进制归档关 → 开", before: 45.464, after: 48.849, unit: "fps", better: "higher", varies: "archive", context: {device: "iPhone", workload: "2 分钟实时对局，7 个机器人"}, contextBefore: {archive: "关", thermal: "全程严重"}, contextAfter: {archive: "开，预热后", thermal: "一般 → 严重"}},
+  {name: "呈现帧率，早先的报告 → 你看到的", before: 113.16, after: 72.9, unit: "fps", better: "higher", context: {device: "iPhone", workload: "30 秒重放"}, contextBefore: {build: "资源预准备候选构建", thermal: "正常", display: "请求 120 Hz"}, contextAfter: {build: "帧率计数器构建", thermal: "一般 / 严重"}}
+])

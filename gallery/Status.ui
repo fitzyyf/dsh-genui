@@ -1,0 +1,9 @@
+Status([
+  {name: "营销站点", status: "on-track", progress: 70, owner: "Marta Rossi", due: "2026-10-16", note: "定价页在评审中，其余已在预发布环境上线。"},
+  {name: "新手引导", status: "at-risk", progress: 40, owner: "Jon Park", due: "2026-10-15", note: "空状态文案改得晚。**需要**在周一前定下检查清单的顺序。"},
+  {name: "等候名单邀请", status: "blocked", progress: 10, owner: "Marta Rossi", due: "2026-10-23", note: "IT 尚未发布 `mail.orbit.example.com` 的 DKIM 记录。"},
+  {name: "媒体资料包", status: "off-track", progress: 60, owner: "Ana Lima", due: "2026-10-08", note: "缺少创始人照片，已错过代理商截止日期。"},
+  {name: "负载测试", status: "not-started", owner: "Dev Patel", due: "2026-10-20"},
+  {name: "计费 v2", status: "done", progress: 100, owner: "Jon Park", due: "2026-10-09"},
+  {name: "法务审核", status: "done", progress: 100, owner: "Jon Park", due: "2026-10-02", note: "隐私政策与 DPA 已签批。"}
+])

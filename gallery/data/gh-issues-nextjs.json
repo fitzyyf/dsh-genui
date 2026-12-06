@@ -1,0 +1,293 @@
+[
+  {
+    "assignees": [],
+    "labels": [
+      {
+        "name": "性能",
+        "color": "5101E2"
+      },
+      {
+        "name": "Turbopack",
+        "color": "FF1E56"
+      }
+    ],
+    "number": 99954,
+    "state": "OPEN",
+    "title": "Turbopack 通过另一个命名空间访问某个命名空间（`lib.core.X`）时，会保留未使用的导出",
+    "updatedAt": "2026-10-09T19:50:06Z",
+    "url": "https://github.com/vercel/next.js/issues/99954"
+  },
+  {
+    "assignees": [],
+    "labels": [
+      {
+        "name": "TypeScript",
+        "color": "226CDE"
+      }
+    ],
+    "number": 99919,
+    "state": "OPEN",
+    "title": "仅含元数据的应用在 `noUnusedLocals` 下，生成的 `.next/dev/types/validator.ts` 中的未使用导入会导致类型检查失败（自 16.4.0 起）",
+    "updatedAt": "2026-10-09T09:30:36Z",
+    "url": "https://github.com/vercel/next.js/issues/99919"
+  },
+  {
+    "assignees": [],
+    "labels": [
+      {
+        "name": "错误处理",
+        "color": "fd0e21"
+      }
+    ],
+    "number": 99915,
+    "state": "OPEN",
+    "title": "终端调整大小后，next dev 的代码框仍保持启动时的终端宽度",
+    "updatedAt": "2026-10-09T08:25:44Z",
+    "url": "https://github.com/vercel/next.js/issues/99915"
+  },
+  {
+    "assignees": [],
+    "labels": [
+      {
+        "name": "服务端操作",
+        "color": "EF04D1"
+      },
+      {
+        "name": "未找到",
+        "color": "b60205"
+      }
+    ],
+    "number": 99913,
+    "state": "OPEN",
+    "title": "无 JavaScript 时调用 notFound() 的服务端操作渲染 404 页面时缺少根布局",
+    "updatedAt": "2026-10-09T07:56:02Z",
+    "url": "https://github.com/vercel/next.js/issues/99913"
+  },
+  {
+    "assignees": [],
+    "labels": [
+      {
+        "name": "图片（next/image）",
+        "color": "45ADE8"
+      },
+      {
+        "name": "运行时",
+        "color": "f81ce5"
+      }
+    ],
+    "number": 99911,
+    "state": "OPEN",
+    "title": "Vercel：图片优化器的本地源返回 5xx 时，启动器因 Cannot find module './.next/server/pages/_next/image.js' 崩溃",
+    "updatedAt": "2026-10-09T23:00:04Z",
+    "url": "https://github.com/vercel/next.js/issues/99911"
+  },
+  {
+    "assignees": [],
+    "labels": [
+      {
+        "name": "CSS",
+        "color": "f1df06"
+      }
+    ],
+    "number": 99905,
+    "state": "OPEN",
+    "title": "启用 `cacheComponents` 时，`useServerInsertedHTML` 的输出在预渲染 HTML 中重复",
+    "updatedAt": "2026-10-08T23:16:10Z",
+    "url": "https://github.com/vercel/next.js/issues/99905"
+  },
+  {
+    "assignees": [],
+    "labels": [],
+    "number": 99903,
+    "state": "OPEN",
+    "title": "revalidateTag(tag, profile) 之后重新生成的条目，在该 profile 的过期窗口结束时再次过期",
+    "updatedAt": "2026-10-08T22:54:05Z",
+    "url": "https://github.com/vercel/next.js/issues/99903"
+  },
+  {
+    "assignees": [],
+    "labels": [
+      {
+        "name": "SWC",
+        "color": "006B75"
+      },
+      {
+        "name": "Turbopack",
+        "color": "FF1E56"
+      }
+    ],
+    "number": 99897,
+    "state": "OPEN",
+    "title": "内层被调用函数带 /* @__PURE__ */ 注释时，Turbopack 在生产构建中删除了该 IIFE",
+    "updatedAt": "2026-10-08T21:05:35Z",
+    "url": "https://github.com/vercel/next.js/issues/99897"
+  },
+  {
+    "assignees": [],
+    "labels": [
+      {
+        "name": "动态路由",
+        "color": "A4336B"
+      }
+    ],
+    "number": 99895,
+    "state": "OPEN",
+    "title": "配置 i18n 后，@next/routing 无法匹配动态 API 路由",
+    "updatedAt": "2026-10-08T20:46:33Z",
+    "url": "https://github.com/vercel/next.js/issues/99895"
+  },
+  {
+    "assignees": [],
+    "labels": [
+      {
+        "name": "Turbopack",
+        "color": "FF1E56"
+      }
+    ],
+    "number": 99894,
+    "state": "OPEN",
+    "title": "设置 cacheHandlers 后，Turbopack 构建边缘路由处理器失败",
+    "updatedAt": "2026-10-08T20:36:20Z",
+    "url": "https://github.com/vercel/next.js/issues/99894"
+  },
+  {
+    "assignees": [],
+    "labels": [],
+    "number": 99884,
+    "state": "OPEN",
+    "title": "过期的“use cache”命中会被后台重新验证替换掉自己在 Resume Data Cache 中的条目，于是开发模式报告未缓存数据，运行时预取也丢失该条目",
+    "updatedAt": "2026-10-08T18:17:32Z",
+    "url": "https://github.com/vercel/next.js/issues/99884"
+  },
+  {
+    "assignees": [],
+    "labels": [
+      {
+        "name": "无效链接",
+        "color": "444444"
+      }
+    ],
+    "number": 99870,
+    "state": "CLOSED",
+    "title": "webpack：某个路由上 next/dynamic 引入的 CSS 被包含进另一个路由的入口 CSS",
+    "updatedAt": "2026-10-08T14:32:32Z",
+    "url": "https://github.com/vercel/next.js/issues/99870"
+  },
+  {
+    "assignees": [],
+    "labels": [
+      {
+        "name": "Webpack",
+        "color": "FF1E56"
+      },
+      {
+        "name": "懒加载",
+        "color": "D93F0B"
+      },
+      {
+        "name": "性能",
+        "color": "5101E2"
+      },
+      {
+        "name": "无效链接",
+        "color": "444444"
+      },
+      {
+        "name": "CSS",
+        "color": "f1df06"
+      }
+    ],
+    "number": 99869,
+    "state": "CLOSED",
+    "title": "webpack：某个路由上 next/dynamic 引入的 CSS 被包含进另一个路由的入口 CSS",
+    "updatedAt": "2026-10-08T14:18:54Z",
+    "url": "https://github.com/vercel/next.js/issues/99869"
+  },
+  {
+    "assignees": [],
+    "labels": [
+      {
+        "name": "无效链接",
+        "color": "444444"
+      }
+    ],
+    "number": 99868,
+    "state": "CLOSED",
+    "title": "webpack：某个路由上 next/dynamic 引入的 CSS 被包含进另一个路由的入口 CSS",
+    "updatedAt": "2026-10-08T14:07:08Z",
+    "url": "https://github.com/vercel/next.js/issues/99868"
+  },
+  {
+    "assignees": [],
+    "labels": [
+      {
+        "name": "无效链接",
+        "color": "444444"
+      }
+    ],
+    "number": 99867,
+    "state": "CLOSED",
+    "title": "测试用，请忽略",
+    "updatedAt": "2026-10-08T14:05:49Z",
+    "url": "https://github.com/vercel/next.js/issues/99867"
+  },
+  {
+    "assignees": [],
+    "labels": [],
+    "number": 99866,
+    "state": "OPEN",
+    "title": "cacheComponents：页面超过过期时间后返回 500，因为 unstable_cache 跳过了 resume data cache（NEXT_STATIC_GEN_BAILOUT）",
+    "updatedAt": "2026-10-08T14:27:10Z",
+    "url": "https://github.com/vercel/next.js/issues/99866"
+  },
+  {
+    "assignees": [],
+    "labels": [],
+    "number": 99862,
+    "state": "OPEN",
+    "title": "revalidateTag(tag, 'max') 会取消同一标签上更早的 revalidateTag(tag, { expire: 0 })",
+    "updatedAt": "2026-10-08T12:40:52Z",
+    "url": "https://github.com/vercel/next.js/issues/99862"
+  },
+  {
+    "assignees": [],
+    "labels": [
+      {
+        "name": "链接与导航",
+        "color": "EFE07C"
+      },
+      {
+        "name": "动态路由",
+        "color": "A4336B"
+      }
+    ],
+    "number": 99861,
+    "state": "OPEN",
+    "title": "cacheComponents：自定义 cacheHandler 未命中时，客户端导航到 generateStaticParams 路径因 React #412 崩溃（回退外壳被当作静态 RSC 提供）",
+    "updatedAt": "2026-10-08T12:22:06Z",
+    "url": "https://github.com/vercel/next.js/issues/99861"
+  },
+  {
+    "assignees": [],
+    "labels": [
+      {
+        "name": "Turbopack",
+        "color": "FF1E56"
+      }
+    ],
+    "number": 99856,
+    "state": "OPEN",
+    "title": "`turbopackModuleFragments`：把 `\"use client\"` 模块中的函数作为 prop 传入时，构建 panic 并报 \"ModuleId not found for ident ... [app-client] (ecmascript) <internal part 0>\"",
+    "updatedAt": "2026-10-08T11:54:12Z",
+    "url": "https://github.com/vercel/next.js/issues/99856"
+  },
+  {
+    "assignees": [],
+    "labels": [],
+    "number": 99850,
+    "state": "OPEN",
+    "title": "静态生成的工作批次超过 V8 最大字符串长度时，next build 挂起",
+    "updatedAt": "2026-10-08T08:32:59Z",
+    "url": "https://github.com/vercel/next.js/issues/99850"
+  }
+]

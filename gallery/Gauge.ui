@@ -1,0 +1,7 @@
+Card("服务器状态", [
+  Grid([
+    Gauge(72, label: "CPU 使用率 %"),
+    Gauge(6.8, max: 8, label: "内存（GB）", tone: "warn"),
+    Gauge(99.4, min: 90, max: 100, label: "在线率 %", tone: "good")
+  ])
+])

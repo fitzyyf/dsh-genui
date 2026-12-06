@@ -1,0 +1,4 @@
+Card("升级之前", [
+  Callout("先备份数据库：这次迁移会重写 orders 表。", tone: "warn", title: "不可逆的迁移"),
+  Callout("在 2 GB 的数据库上，升级大约需要 4 分钟。", tone: "info")
+])

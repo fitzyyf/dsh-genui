@@ -1,0 +1,10 @@
+Card("情绪板：黄金时刻", [
+  Gallery([
+    {src: "images/golden-hour.webp", caption: "参考画面"},
+    {query: "wheat field sunset", caption: "暖色逆光"},
+    {query: "lavender field Provence", caption: "柔和紫色点缀"},
+    {src: "images/footer-planet.webp", caption: "行星渲染图"},
+    {query: "sunflower close up"},
+    {query: "misty morning meadow", caption: "晨雾"}
+  ])
+])

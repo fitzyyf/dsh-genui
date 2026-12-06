@@ -1,0 +1,4 @@
+Card("构建为什么失败", [
+  Text("类型检查在 **src/api/users.ts** 失败：`email` 可能为 null。"),
+  Details("完整编译输出", [Code("src/api/users.ts(42,18): error TS2322: Type 'string | null' is not assignable to type 'string'.", language: "text")])
+])

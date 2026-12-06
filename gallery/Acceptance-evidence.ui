@@ -1,0 +1,9 @@
+Acceptance({title: "验收组件，第 4 轮", criteria: [
+  {name: "gate 示例渲染后没有错误行", status: "passed", by: "gallery-shot.mjs", method: "Chromium 1300 px；WebKit 模拟 iPhone 15，393 px，深色", at: "2026-10-10T02:02:37Z", evidence: [{image: "data/acceptance/shots/gate-light.png", label: "桌面，浅色"}, {image: "data/acceptance/shots/gate-phone-dark.png", label: "手机，深色"}]},
+  {name: "单元格在标记的行打开对应证据", status: "passed", by: "gallery-shot.mjs", method: "--click 点击 paused-layout 单元格", at: "2026-10-10T02:02:37Z", evidence: "data/acceptance/shots/gate-cell-opened.png"},
+  {name: "负责人的 complete: true 会被判为矛盾，而不是直接采信", status: "passed", by: "vitest", evidence: {path: "data/acceptance/coil-gate.json", line: 3, label: "gate 结果显示已完成"}},
+  {name: "逻辑与降级测试通过", status: "passed", by: "vitest", method: "npx vitest run core/acceptance.test.ts core/markdown-a4.test.ts", evidence: {text: " Test Files  2 passed (2)\n      Tests  26 passed (26)", label: "vitest"}},
+  {name: "读屏软件能读出每个单元格", status: "claimed", by: "构建者", note: "每个单元格都是一个展开按钮，名称为「criterion · column: status」。没有用 VoiceOver 走查。", evidence: {url: "https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/", label: "WAI-ARIA 展开模式"}},
+  {name: "在 DOM 测试中渲染", status: "no match", method: "npx vitest run -t \"Acceptance renders in a DOM\"", note: "仓库没有 DOM 测试环境，过滤器没有匹配到任何用例。", evidence: " Test Files  46 skipped (46)\n      Tests  564 skipped (564)"},
+  {name: "在真机 iPhone 上渲染", status: "not tested", needs: "在 iPhone 上打开 gallery", note: "只在 WebKit 的 iPhone 模拟环境里检查过。"}
+]})

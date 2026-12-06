@@ -1,0 +1,9 @@
+Card("撤销已推送的提交且不改写历史", [
+  Walkthrough([
+    {title: "找到这个提交", body: "列出分支上最近的提交，复制要撤销那次的哈希。", code: "git log --oneline -5", language: "bash"},
+    {title: "撤销它", body: "`git revert` 会新增一个**新**提交，应用相反的改动，因此已经拉取过的人仍保持同步。", code: "git revert 3f2a91c", language: "bash"},
+    {title: "如有冲突就解决", body: "如果后续提交改到了相同的行，Git 会停下并标出冲突。修好文件后继续：", code: "git add -A\ngit revert --continue", language: "bash"},
+    {title: "推送", body: "像普通提交一样推送这次撤销。不需要强制推送。", code: "git push", language: "bash"},
+    {title: "确认", body: "分支上现在有两个提交：原提交和它的撤销提交。工作区与原提交之前的状态一致。"}
+  ])
+])

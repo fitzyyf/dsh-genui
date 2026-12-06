@@ -1,0 +1,4 @@
+Card("慢烤羊肩", [
+  ImageSearch("slow roasted lamb shoulder", alt: "配蔬菜的烤羊肩"),
+  Text("用大蒜、迷迭香和盐抹匀；**150 °C 盖着烤 4 小时**，再开盖用 220 °C 烤 20 分钟。")
+])

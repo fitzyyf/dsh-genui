@@ -1,0 +1,5 @@
+$notes = ""
+Card("有什么需要评审者知道的吗？", [
+  TextArea($notes, label: "备注", placeholder: "背景、风险、需要查看的截图"),
+  Button("加入 PR", Send("加入 PR 描述：" + $notes))
+])

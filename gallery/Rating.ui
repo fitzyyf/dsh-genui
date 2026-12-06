@@ -1,0 +1,5 @@
+$stars = 4
+Card("这次评审有多大帮助？", [
+  Rating($stars, label: "你的评分"),
+  Button("提交评分", Send("我给这次评审打 " + $stars + " 分（满分 5）"))
+])

@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "title": "内联界面",
+    "description": "Agent 用图表、示意图、地图、计划和表单直接作答，内容内联渲染在对话里；订单大屏可接 MCP 数据。",
+    "detail": "docs/MANUAL.md"
+  },
+  "panel": "内联界面",
+  "gallery": {
+    "title": "内联界面组件库",
+    "subtitle": "{components} 个组件 · {examples} 个可运行示例",
+    "browse": "浏览",
+    "playground": "试验台",
+    "search": "搜索 {count} 个组件，例如 Chart、Map、Decision",
+    "noMatch": "没有组件匹配“{query}”。",
+    "noExample": "{name} 还没有可运行示例。在回复里用 ui 代码块写一个。",
+    "reading": "正在读取示例…",
+    "playgroundHint": "修改下面这段规格，并直接操作实时预览。",
+    "wouldSend": "回复按钮本会发送：{text}"
+  },
+  "card": {
+    "building": "正在构建界面…",
+    "broken": "这个界面无法渲染",
+    "source": "规格",
+    "hideSource": "收起规格",
+    "specSource": "规格源码",
+    "copied": "已复制",
+    "sourceCopied": "源码已复制",
+    "copyFailed": "复制失败",
+    "warnings": "{count} 条警告",
+    "warning": "1 条警告"
+  }
+}

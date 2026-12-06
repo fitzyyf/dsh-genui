@@ -1,0 +1,8 @@
+Card("这一周花在哪", [
+  SegmentedBar([
+    {label: "深度工作", value: 18},
+    {label: "会议", value: 9.5},
+    {label: "代码评审", value: 6},
+    {label: "行政", value: 3, tone: "neutral"}
+  ], unit: "h")
+])

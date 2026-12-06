@@ -1,0 +1,3 @@
+Card("HTTP 状态码", [
+  Flashcards([{front: "401", back: "未授权：没有凭证或凭证无效"}, {front: "403", back: "禁止访问：凭证有效，但无权访问"}, {front: "429", back: "请求过多"}])
+])

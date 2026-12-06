@@ -1,0 +1,8 @@
+Card("办公室步行范围内的咖啡", [
+  Map([
+    {name: "Fábrica Coffee Roasters", lat: 38.7167, lng: -9.1428, note: "手冲最好。"},
+    {name: "Hello, Kristof", lat: 38.7105, lng: -9.1478, note: "店面很小，早点去。"},
+    {name: "Copenhagen Coffee Lab", lat: 38.7089, lng: -9.1520},
+    {name: "The Mill", lat: 38.7090, lng: -9.1525, note: "也有早午餐。"}
+  ])
+])

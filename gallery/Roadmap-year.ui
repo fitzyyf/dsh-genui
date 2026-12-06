@@ -1,0 +1,9 @@
+Roadmap([
+  {title: "内部测试", start: "2026-06-01", end: "2026-08-14", lane: "Orbit", status: "done"},
+  {title: "公开测试", start: "2026-08-17", end: "2026-10-30", lane: "Orbit", status: "active", progress: 75},
+  {title: "正式发布", milestone: "2026-11-03", lane: "Orbit", after: "公开测试"},
+  {title: "团队与 SSO", start: "2026-10-19", end: "2027-01-29", lane: "Orbit", status: "planned", after: "公开测试"},
+  {title: "移动端应用", start: "2026-09-01", end: "2026-12-18", lane: "移动端", status: "at-risk", progress: 30, owner: "Jon Park"},
+  {title: "离线模式", start: "2027-01-04", end: "2027-03-26", lane: "移动端", status: "planned", after: "移动端应用"},
+  {title: "SOC 2 Type I", start: "2026-07-06", end: "2026-10-02", lane: "合规", status: "blocked", progress: 80, owner: "Dev Patel", detail: "审计现场时间改了，报告延期。"}
+])

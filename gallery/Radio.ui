@@ -1,0 +1,5 @@
+$plan = "monthly"
+Card("按什么周期计费？", [
+  Radio($plan, [{value: "monthly", detail: "随时可以取消"}, {value: "yearly", detail: "送两个月"}, {value: "lifetime", detail: "一次付清"}]),
+  Button("选择 " + $plan, Send("按 " + $plan + " 计费"), variant: "primary")
+])

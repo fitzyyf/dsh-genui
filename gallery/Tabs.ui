@@ -1,0 +1,8 @@
+Card("发布检查清单", [
+  Row([Metric("构建", "128", note: "本周"), Metric("失败", "3", tone: "bad"), Metric("p95", "4.2 s", tone: "good")]),
+  Callout("**周五**冻结发布。请在周四中午前合并。", tone: "warn", title: "冻结"),
+  Tabs(["步骤", "详情"], [
+    Steps([{title: "设计", status: "done"}, {title: "构建", detail: "先做 API", status: "current"}, {title: "上线", status: "blocked"}]),
+    KeyValue({"分支": "feat/catalog", "负责人": "Sam", "状态": Badge("评审中", tone: "info")})
+  ])
+])

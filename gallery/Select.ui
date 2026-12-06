@@ -1,0 +1,5 @@
+$region = "eu-west"
+Card("部署区域", [
+  Select($region, ["us-east", "us-west", "eu-west", "eu-central", "ap-south", "ap-northeast"], label: "区域"),
+  Text("从里斯本发出的请求先到 **" + $region + "**。")
+])

@@ -1,0 +1,7 @@
+$budget = 1200
+$months = 6
+Card("储蓄目标", [
+  Slider($budget, 100, 5000, 100, label: "每月储蓄（美元）"),
+  Slider($months, 1, 24, label: "月数"),
+  Metric("届时可得", "$" + fmt($budget * $months), tone: "good")
+])

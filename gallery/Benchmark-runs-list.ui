@@ -1,0 +1,9 @@
+Benchmark([
+  {name: "二进制归档关闭", metrics: {fps: 45.464, p99_ms: 41.675}, context: {workload: "2 分钟实时对局，7 个机器人", thermal: "严重"}},
+  {name: "二进制归档开启，预热后", metrics: {fps: 48.849, p99_ms: 41.675}, context: {workload: "2 分钟实时对局，7 个机器人", thermal: "一般 → 严重"}},
+  {name: "探针校正 + 资源批处理", metrics: {fps: 49.825, p99_ms: 29.173}, context: {workload: "2 分钟实时对局，7 个机器人"}},
+  {name: "ThinLTO 实验", metrics: {fps: 49.683, p99_ms: 33.34}, context: {workload: "2 分钟实时对局，7 个机器人"}},
+  {name: "开启暂存复用", metrics: {fps: 43.259, p99_ms: 33.34}, context: {workload: "2 分钟实时对局，7 个机器人"}},
+  {name: "直接写入内存区", metrics: {fps: 37.7, p99_ms: 33.34}, context: {workload: "2 分钟实时对局，7 个机器人", thermal: "一般 / 严重"}},
+  {name: "对局结束后重新启动", status: "failed", metrics: {}, context: {workload: "实时对局，2 个机器人", thermal: "严重"}, note: "在 GPU 预热阶段停止"}
+])

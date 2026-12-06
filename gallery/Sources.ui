@@ -1,0 +1,8 @@
+Card("各国的自行车车灯规定", [
+  Text("天黑后的车灯规定各国不同；这些页面把多国规则并列对比 [1]，并给出英国的完整规定 [2]。"),
+  Sources([
+    {url: "https://en.wikipedia.org/wiki/Bicycle_lighting", title: "自行车照明", note: "概述多个国家的车灯规定"},
+    {url: "https://www.gov.uk/guidance/the-highway-code/rules-for-cyclists-59-to-82", title: "《高速公路法规》：骑行者规则（59 至 82 条）", note: "第 60 条涵盖夜间车灯与反光装置"},
+    "https://www.cyclinguk.org/article/cycling-guide/lights"
+  ])
+])

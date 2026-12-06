@@ -1,0 +1,9 @@
+Benchmark([
+  {name: "冷启动", before: 412, after: 298, unit: "ms", stddev: 14},
+  {name: "p95 /api/search", before: 184, after: 191, unit: "ms", stddev: 9},
+  {name: "p99 /api/search", before: 402, after: 455, unit: "ms", stddev: 12},
+  {name: "吞吐量", before: 1840, after: 2310, unit: "req/s", better: "higher"},
+  {name: "app.js（gzip 后）", before: 148.2, after: 131.6, unit: "KB"},
+  {name: "峰值内存", before: 212, after: 213, unit: "MB"},
+  {name: "测试套件", before: 48.6, after: 49.1, unit: "s", note: "vitest run，1,214 个测试"}
+])

@@ -1,0 +1,12 @@
+Decision([
+  {name: "pg-boss", scores: [4, 5, 4, 3, 4], pros: ["跑在我们已经在运维的 Postgres 上", "任务与业务行在同一事务里提交"], cons: ["数据量大时轮询会增加负载"]},
+  {name: "BullMQ", scores: [5, 2, 4, 5, 4], pros: ["四者中最快", "内置限流和工作流"], cons: ["需要带持久化的 Redis，我们没有"]},
+  {name: "Graphile Worker", scores: [4, 5, 4, 2, 3], pros: ["LISTEN/NOTIFY，没有轮询延迟"], cons: ["社区较小", "定时任务支持比较基础"]},
+  {name: "SQS + Lambda", scores: [5, 3, 3, 4, 2], pros: ["不用自己跑服务器"], cons: ["只保证至少一次投递，必须去重", "本地开发需要模拟器"], note: "会把后台任务进程绑在 AWS 上。"}
+], [
+  {name: "吞吐量", note: "峰值约 40 个任务/秒"},
+  {name: "运维成本", weight: 3, note: "两人团队"},
+  {name: "投递保证", weight: 2},
+  {name: "生态与文档"},
+  {name: "本地开发", weight: 2}
+])

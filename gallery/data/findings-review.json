@@ -1,0 +1,76 @@
+{
+  "game": "Coil",
+  "verdict": "fix-required",
+  "findings": [
+    {
+      "id": "S1",
+      "severity": "P1",
+      "area": "共享外壳",
+      "issue": "暂停抽屉的次要文字在深色主题下对比度不达标",
+      "evidence": "在 390×844 下测得抽屉次要文字的对比度为 3.1:1（WCAG AA 要求 4.5:1）。这是共享外壳的缺陷，在 Coil 中可见，不是 Coil 样式表自身的缺陷。",
+      "fix": "提高外壳在深色主题下的弱化文字颜色；所有游戏都会继承这一改动。",
+      "status": "deferred",
+      "owner": "共享外壳",
+      "round": 2,
+      "note": "不在 Coil 负责人的目录内。已连同对比度测量结果交给外壳负责人。"
+    },
+    {
+      "id": "S2",
+      "severity": "P1",
+      "area": "动效",
+      "issue": "游戏进行中开启减弱动态效果后，粒子仍在运动",
+      "evidence": "在游玩过程中模拟 `prefers-reduced-motion: reduce`，碰撞产生的爆发粒子仍继续动画约 2 秒。",
+      "fix": "减弱动态效果偏好变化时就清除活跃粒子，而不是只在粒子生成时判断。",
+      "status": "fixed",
+      "owner": "Coil 负责人",
+      "round": 2,
+      "note": "负责人称粒子已在偏好变化时清除；评审人尚未重跑减弱动态效果的探测。"
+    },
+    {
+      "id": "S3",
+      "severity": "P2",
+      "area": "渲染",
+      "issue": "游戏暂停时画布仍在每一帧重绘",
+      "evidence": "在抽屉打开的状态下暂停 10 秒：性能记录显示每个动画帧都发生一次完整的画布重绘。",
+      "fix": "暂停时把画布时序改为事件驱动：只在尺寸变化和状态变化时重绘。",
+      "status": "confirmed",
+      "owner": "Coil 负责人",
+      "by": "评审人",
+      "round": 2,
+      "note": "修复后重新记录：暂停时没有重绘，尺寸变化时重绘一次。"
+    },
+    {
+      "id": "S4",
+      "severity": "P2",
+      "area": "输入",
+      "issue": "横屏下触摸转向的点击区域小于 44 px",
+      "evidence": "在 844×390 下测得转向的点击区域为 36×36 px。",
+      "fix": "让转向控件在每种视口下都有至少 44 px 的点击区域。",
+      "status": "open",
+      "owner": "Coil 负责人",
+      "round": 2
+    },
+    {
+      "id": "S5",
+      "severity": "P2",
+      "area": "布局",
+      "issue": "蛇头在场地顶边与得分 HUD 重叠",
+      "evidence": "1440×900 的截图：蛇头贴住上墙时画在了得分之上。",
+      "fix": "按 HUD 的高度给场地留出内边距。",
+      "status": "rejected",
+      "owner": "Coil 负责人",
+      "round": 2,
+      "note": "仅截取场地的 1440×900 与 390×844 截图显示 HUD 位于场地边界之外。评审截图中的重叠来自调试浮层，正式版本中该浮层默认关闭。"
+    }
+  ],
+  "evidence": [
+    "源服务器，Chrome 视口 1440×900、390×844 和 844×390",
+    "在 DevTools 中模拟减弱动态效果；已测试键盘与触摸输入",
+    "未测试真实模型对战：评审期间推理通道不可用"
+  ],
+  "artifacts": [
+    "review/coil/desktop-1440x900.png",
+    "review/coil/portrait-390x844-reduced-motion.png",
+    "review/coil/paused-trace.json"
+  ]
+}

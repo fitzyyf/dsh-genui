@@ -1,0 +1,8 @@
+Card("里斯本西边的一天", [
+  Map([
+    {name: "Belém Tower, Lisbon", note: "开门 9:30 就去，避开旅游团。"},
+    {name: "Pena Palace, Sintra", note: "订 10:30 的时段；公园要逛两小时。"},
+    {name: "Cabo da Roca", note: "欧洲大陆最西端。风大。"},
+    {name: "Cascais", lat: 38.6979, lng: -9.4215, note: "在码头边吃晚饭；坐火车回 Cais do Sodré。"}
+  ], route: true)
+])

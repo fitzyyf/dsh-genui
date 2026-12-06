@@ -1,0 +1,8 @@
+Card("这个画面里有什么", [
+  Hotspots("images/golden-hour.webp", [
+    {x: 62, y: 14, title: "云", text: "柔软的积云缓缓飘过晴空。"},
+    {x: 34, y: 61, title: "萤火虫", text: "草尖上方的小绿光点。"},
+    {x: 55, y: 82, title: "野花", text: "粉色和黄色的小花散落在草甸上。"},
+    {x: 99, y: 64, title: "山坡边缘", text: "坡面向右侧下落。"}
+  ])
+])

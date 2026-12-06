@@ -1,0 +1,4 @@
+Card("页脚插图", [
+  Image("images/golden-hour.webp", alt: "黄金时刻的草坡"),
+  Text("按 800 px 宽渲染；3200 px 的原图在 public/assets/world/ 下。")
+])

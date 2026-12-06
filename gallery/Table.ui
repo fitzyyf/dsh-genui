@@ -1,0 +1,7 @@
+Card("托管方案", [
+  Table(["方案", "费用", "冷启动", "说明"], [
+    ["Workers", "$5/月", Badge("~0 ms", tone: "good"), "静态资源与 API 一次部署"],
+    ["Pages", "免费", Badge("不适用", tone: "neutral"), "仅支持静态内容"],
+    ["VPS", "$6/月", Badge("无", tone: "good"), "操作系统补丁需自行维护"]
+  ])
+])

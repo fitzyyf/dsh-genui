@@ -1,0 +1,15 @@
+Card("用魔法链接登录", [
+  Diagram(`sequenceDiagram
+  participant Browser as 浏览器
+  participant API
+  participant Mailer as 邮件服务
+  Browser->>API: POST /login {email}
+  API->>Mailer: 发送链接（token，15 分钟）
+  Mailer-->>Browser: 带链接的邮件
+  Browser->>API: GET /verify?token=…
+  API-->>Browser: 会话 cookie`, {
+    Browser: "邮件到达前拿不到 token；链接会在新标签页打开。",
+    API: [Text("只存 token 的**哈希**，所以数据库泄露也无法登录任何账号。"), Code("const hash = sha256(token)\nawait db.tokens.insert({ hash, email, expires })", "ts")],
+    Mailer: "通过事务邮件服务发送。退信只记录，不重试。"
+  })
+])

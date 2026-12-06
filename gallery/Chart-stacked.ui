@@ -1,0 +1,5 @@
+rows = Load("data/deploys.json")
+Card("发布次数", [
+  Chart("bar", rows.map(r => r.day), {"网页": rows.map(r => r.web), "移动端": rows.map(r => r.mobile)}, stacked: true),
+  Table(["日期", "网页", "移动端"], rows.map(r => [r.day, r.web, r.mobile]))
+])

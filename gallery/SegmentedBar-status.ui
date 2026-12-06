@@ -1,0 +1,8 @@
+Card("测试运行 #4182", [
+  SegmentedBar([
+    {label: "通过", value: 1284, tone: "good"},
+    {label: "不稳定", value: 37, tone: "warn"},
+    {label: "失败", value: 6, tone: "bad"},
+    {label: "跳过", value: 2, tone: "neutral"}
+  ])
+])

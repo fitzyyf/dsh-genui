@@ -1,0 +1,12 @@
+Board([
+  {key: "LCH-31", title: "定价页：年付切换与欧盟增值税说明", status: "in_progress", priority: "high", labels: ["网页", "计费"], owner: "Marta Rossi", due: "2026-10-14", agentsWorking: 2, detail: "在月付和年付之间切换；对欧盟访客显示含税价格。\n\n- [x] 切换开关\n- [ ] 增值税文案经财务复核"},
+  {key: "LCH-28", title: "空项目视图里的新手引导清单", status: "in_review", priority: "medium", labels: ["应用"], owner: "Jon Park", due: "2026-10-12", url: "https://github.com/get-bb/bb/issues/5268"},
+  {key: "LCH-25", title: "媒体资料包：浅色和深色各一套 2× 截图", status: "in_progress", priority: "medium", labels: ["市场"], owner: "Ana Lima", due: "2026-10-07"},
+  {key: "LCH-33", title: "status.orbit.example.com 上的状态页", status: "todo", priority: "low", labels: ["基础设施"], due: "2026-10-23"},
+  {key: "LCH-34", title: "按发布流量的 5 倍压测注册流程", status: "todo", priority: "urgent", labels: ["基础设施", "发布阻塞"], owner: "Dev Patel", due: "2026-10-16"},
+  {key: "LCH-35", title: "发布日操作手册与值班轮班", status: "todo", priority: "high", owner: "Dev Patel", due: "2026-10-21"},
+  {key: "LCH-29", title: "等待名单邀请邮件（3 批）", status: "blocked", priority: "high", labels: ["邮件"], owner: "Marta Rossi", due: "2026-10-09", detail: "等发信域名的 DKIM 记录。"},
+  {key: "LCH-21", title: "品牌更新：标志、颜色变量、站点图标", status: "done", priority: "medium", labels: ["设计"], owner: "Ana Lima"},
+  {key: "LCH-19", title: "隐私政策与 DPA 经法务复核", status: "done", priority: "high", labels: ["法务"], owner: "Jon Park"},
+  {key: "LCH-36", title: "Product Hunt 上架文案", status: "backlog", priority: "none", labels: ["市场"]}
+])

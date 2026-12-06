@@ -1,0 +1,8 @@
+Estimate([
+  {title: "server.ts 里的环境 RPC（列出、状态、PR）", low: 1, likely: 1.5, high: 3},
+  {title: "按行懒加载 git 状态和 PR，每次几个", low: 1, likely: 2, high: 4},
+  {title: "面板界面：行、实时状态、领先/落后", low: 2, likely: 3, high: 5},
+  {title: "带退避的轮询，只在可见时进行", low: 0.5, likely: 1, high: 2},
+  {title: "Markdown 降级显示与示例页", low: 0.5, likely: 0.5, high: 1},
+  {title: "已删除的环境和非 git 环境", low: 0.5, high: 3}
+], "d")

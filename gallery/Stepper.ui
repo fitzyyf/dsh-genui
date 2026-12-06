@@ -1,0 +1,5 @@
+$guests = 6
+Card("为你的聚会做海鲜饭", [
+  Stepper($guests, min: 1, max: 20, label: "人数"),
+  Table(["食材", "用量"], [["米", fmt($guests * 90) + " g"], ["高汤", fmt($guests * 0.25, 2) + " l"], ["藏红花", fmt($guests * 0.05, 2) + " g"]])
+])

@@ -1,0 +1,8 @@
+Card("托管站点的三种方式", [
+  Carousel([
+    Card("Workers", [Badge("推荐", tone: "good"), Text("静态资源和 API 一次部署上线。"), Metric("冷启动", "~0 ms"), Button("选 Workers")]),
+    Card("Pages", [Text("由 Git 驱动构建，每个分支一份预览。"), Metric("构建", "~40 s"), Button("选 Pages")]),
+    Card("小型 VPS", [Text("完全可控；补丁和备份都要自己做。"), Metric("费用", "$6/月"), Button("选 VPS")]),
+    Card("容器", [Text("一个镜像到处跑；冷启动更慢。"), Metric("冷启动", "~2 s"), Button("选容器")])
+  ])
+])

@@ -1,0 +1,122 @@
+$period = "30d"
+$days = 30
+
+d7 = {
+  label: "近 7 天",
+  regions: [
+    {region: "华东", logins: 312400, rate: 94.8, trend: 2.4},
+    {region: "华南", logins: 248900, rate: 93.6, trend: 1.1},
+    {region: "华北", logins: 201300, rate: 92.1, trend: -0.6},
+    {region: "西南", logins: 118700, rate: 90.4, trend: 0.3},
+    {region: "海外", logins: 65700, rate: 88.2, trend: -1.8}
+  ],
+  peak: 142100,
+  prevRate: 92.6,
+  methods: [["密码登录", 521300], ["企业 SSO", 312400], ["短信验证码", 98600], ["通行密钥", 14700]],
+  hourly: [2100, 1800, 1500, 1300, 1600, 4200, 11800, 24600, 38200, 44100, 46800, 45200, 43100, 44900, 47300, 46100, 43700, 39600, 31200, 24800, 18400, 12600, 7400, 3900],
+  events: [
+    {time: "09:12", title: "华北区域成功率跌破 92%", detail: "持续 18 分钟，涉及 3 个接入点", tone: "warn"},
+    {time: "11:40", title: "短信通道限流触发", detail: "验证码发送延迟中位数升至 4.2 秒", tone: "warn"},
+    {time: "14:05", title: "通行密钥登录量创新高", detail: "占当日登录 2.1%，较上周翻倍", tone: "good"},
+    {time: "16:30", title: "海外节点延迟恢复正常", detail: "P95 从 820ms 回落至 210ms", tone: "good"}
+  ]
+}
+
+d30 = {
+  label: "近 30 天",
+  regions: [
+    {region: "华东", logins: 1462400, rate: 94.6, trend: 2.1},
+    {region: "华南", logins: 1168300, rate: 93.4, trend: 1.3},
+    {region: "华北", logins: 942700, rate: 91.8, trend: -0.4},
+    {region: "西南", logins: 556400, rate: 90.1, trend: 0.6},
+    {region: "海外", logins: 307000, rate: 87.9, trend: -2.2}
+  ],
+  peak: 139200,
+  prevRate: 92.4,
+  methods: [["密码登录", 2310000], ["企业 SSO", 1482000], ["短信验证码", 498700], ["通行密钥", 146100]],
+  hourly: [9800, 7600, 6100, 5400, 6800, 17400, 46800, 98200, 148400, 171200, 182600, 176400, 168900, 174800, 184100, 179600, 170200, 154800, 122400, 96400, 71200, 48600, 28400, 15200],
+  events: [
+    {time: "第 4 天", title: "华北区域成功率跌破 92%", detail: "持续 3 小时，已定位到单点故障", tone: "warn"},
+    {time: "第 11 天", title: "短信通道限流触发", detail: "验证码发送延迟中位数升至 4.2 秒", tone: "warn"},
+    {time: "第 19 天", title: "通行密钥登录量创新高", detail: "占当日登录 3.1%，较上月翻倍", tone: "good"},
+    {time: "第 26 天", title: "海外节点延迟恢复正常", detail: "P95 从 820ms 回落至 210ms", tone: "good"}
+  ]
+}
+
+d90 = {
+  label: "近 90 天",
+  regions: [
+    {region: "华东", logins: 8302400, rate: 94.2, trend: 1.4},
+    {region: "华南", logins: 6618900, rate: 93.0, trend: 0.9},
+    {region: "华北", logins: 5332100, rate: 91.2, trend: -1.1},
+    {region: "西南", logins: 3107800, rate: 89.6, trend: 0.2},
+    {region: "海外", logins: 1530500, rate: 86.4, trend: -3.0}
+  ],
+  peak: 271200,
+  prevRate: 91.9,
+  methods: [["密码登录", 12940000], ["企业 SSO", 8302000], ["短信验证码", 2793100], ["通行密钥", 841600]],
+  hourly: [28400, 22100, 17800, 15600, 19400, 49200, 132800, 278400, 421600, 486200, 518400, 501600, 480200, 496800, 524100, 510300, 483600, 439800, 347200, 274600, 202400, 138600, 81400, 44300],
+  events: [
+    {time: "第 8 天", title: "华北区域成功率跌破 92%", detail: "持续 3 小时，已定位到单点故障", tone: "warn"},
+    {time: "第 31 天", title: "短信通道限流触发", detail: "验证码发送延迟中位数升至 4.2 秒", tone: "warn"},
+    {time: "第 57 天", title: "通行密钥登录量创新高", detail: "占当日登录 3.4%，较上季度翻倍", tone: "good"},
+    {time: "第 74 天", title: "海外节点延迟恢复正常", detail: "P95 从 820ms 回落至 210ms", tone: "good"}
+  ]
+}
+
+w = $period == "7d" ? d7 : $period == "30d" ? d30 : d90
+rows = w.regions
+
+total = sum(rows.map(r => r.logins))
+rate = round(sum(rows.map(r => r.logins * r.rate)) / total, 2)
+delta = round(rate - w.prevRate, 2)
+failed = round(total * (100 - rate) / 100, 0)
+accounts = round(failed * 0.31, 0)
+stuffing = round(failed * 0.018, 0)
+healthy = rate >= 93
+risk = rows.filter(r => r.rate < 92)
+hourLabels = w.hourly.map((v, i) => i + "时")
+
+Card("登录与访问监控 · " + w.label, [
+  Row([
+    Choice($period, ["7d", "30d", "90d"], label: "时间范围"),
+    Stepper($days, 1, 90, label: "天数")
+  ]),
+  Row([
+    Metric("登录总量", fmt(total), note: w.label),
+    Metric("成功率", rate + "%", note: (delta >= 0 ? "+" : "") + delta + " 个百分点", tone: healthy ? "good" : "warn"),
+    Metric("失败次数", fmt(failed), note: "疑似撞库 " + fmt(stuffing), tone: healthy ? "neutral" : "warn"),
+    Metric("受影响账号", fmt(accounts), note: "去重后口径")
+  ]),
+  Callout(
+    healthy
+      ? "整体成功率 " + rate + "%，高于 93% 的健康线。"
+      : "整体成功率 " + rate + "%，低于 93% 健康线。" + (risk.length > 0 ? "低于 92% 的区域：" + risk.map(r => r.region).join("、") + "。" : ""),
+    tone: healthy ? "good" : "warn",
+    title: healthy ? "状态正常" : "需要关注"
+  ),
+  Divider(),
+  Text("**登录方式构成**"),
+  SegmentedBar(w.methods.map(m => { return {label: m[0], value: m[1]} }), unit: "次"),
+  Divider(),
+  Text("**分区域成功率**"),
+  Table(["区域", "登录量", "成功率", "失败", "环比", "状态"], rows.map(r => [
+    r.region,
+    fmt(r.logins),
+    r.rate + "%",
+    fmt(round(r.logins * (100 - r.rate) / 100, 0)),
+    (r.trend >= 0 ? "▲ +" : "▼ ") + r.trend + "%",
+    r.rate >= 93 ? "正常" : r.rate >= 90 ? "偏低" : "告警"
+  ])),
+  Divider(),
+  Text("**24 小时登录分布**"),
+  Chart("bar", hourLabels, {"登录量": w.hourly}, unit: "次"),
+  Divider(),
+  Text("**近期事件**"),
+  Timeline(w.events),
+  Row([
+    Button("看失败原因分布", Send("看失败原因分布，当前 " + $period), variant: "primary"),
+    Button("导出明细", Queue("导出 " + $period + " 的登录明细")),
+    Button("切到 90 天", Set($period, "90d"), variant: "secondary")
+  ])
+])

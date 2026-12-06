@@ -1,0 +1,16 @@
+Card("候补名单报名怎么处理", [
+  Diagram(`flowchart TD
+  start((表单已提交)) --> guard{同源且有效？}
+  guard -->|否| reject[400 或 403]
+  guard -->|是| turnstile{Turnstile 通过？}
+  turnstile -->|否| failed[400 turnstile-failed]
+  turnstile -->|是| place[取下一个名额]
+  place --> counter[(WaitlistCounter)]
+  place --> contacts[(邮件列表)]
+  contacts --> mail>欢迎邮件]
+  subgraph worker [工作进程]
+    guard
+    turnstile
+    place
+  end`, {counter: "一条 SQL 语句发出下一个号码，两个人同时加入也不会拿到同一个名额。", mail: "当日额度够就立即发出；不够就由每小时的任务发出。"})
+])

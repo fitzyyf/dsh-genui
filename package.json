@@ -1,0 +1,59 @@
+{
+  "name": "dsh-genui",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Agents answer with charts, diagrams, maps, plans and forms rendered inline in Chat.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fitzyyf/dsh-genui.git"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "docs/*.md",
+    "gallery/*.ui",
+    "gallery/data/**/*",
+    "gallery/images/*",
+    "docs/**/*.ui",
+    "docs/**/*.png",
+    "docs/MANUAL.md",
+    "docs/ORDER-MCP.md"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-chat"
+      ]
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "typescript": "^7.0.2"
+  }
+}

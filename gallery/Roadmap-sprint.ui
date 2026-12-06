@@ -1,0 +1,8 @@
+Roadmap([
+  {title: "定价页", start: "2026-10-05", end: "2026-10-09", group: "网页", status: "done", owner: "Marta Rossi"},
+  {title: "增值税文案评审", start: "2026-10-09", days: 3, group: "网页", status: "active", progress: 50, owner: "Marta Rossi", after: "定价页"},
+  {title: "上手清单", start: "2026-10-06", end: "2026-10-14", group: "应用", status: "at-risk", progress: 45, owner: "Jon Park"},
+  {title: "空状态插图", start: "2026-10-12", end: "2026-10-15", group: "应用", owner: "Ana Lima", after: "上手清单"},
+  {title: "5 倍压力测试", start: "2026-10-13", end: "2026-10-16", group: "基础设施", owner: "Dev Patel"},
+  {title: "迭代评审", milestone: "2026-10-16", group: "基础设施"}
+])

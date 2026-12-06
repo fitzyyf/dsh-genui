@@ -1,0 +1,153 @@
+{
+  "subject": "Coil 改版验收",
+  "complete": true,
+  "columns": [
+    "源服务器",
+    "已发布站点"
+  ],
+  "limitations": [
+    "竖屏和横屏都在 Chrome 移动端模拟里检查，没有用真机。",
+    "Rook 计费被阻断，所以两个环境都没有跑成实机 Rook 对战。"
+  ],
+  "criteria": [
+    {
+      "name": "桌面布局能装下竞技场",
+      "detail": "1440×900，没有滚动条，HUD 在框内",
+      "cells": {
+        "源服务器": {
+          "status": "passed",
+          "by": "评审人",
+          "method": "Chrome 1440×900",
+          "evidence": "data/acceptance/coil/viewport-lifecycle.json:4"
+        },
+        "已发布站点": {
+          "status": "passed",
+          "by": "门禁",
+          "method": "公开冒烟测试，Chrome 1440×900"
+        }
+      }
+    },
+    {
+      "name": "竖屏控件放得下",
+      "detail": "393×852",
+      "cells": {
+        "源服务器": {
+          "status": "passed",
+          "by": "评审人",
+          "method": "Chrome 移动端模拟，不是真机",
+          "evidence": "data/acceptance/coil/viewport-lifecycle.json:10"
+        },
+        "已发布站点": {
+          "status": "not exercised",
+          "note": "公开冒烟测试只覆盖桌面端。"
+        }
+      }
+    },
+    {
+      "name": "横屏控件放得下",
+      "cells": {
+        "源服务器": {
+          "status": "passed",
+          "by": "评审人",
+          "method": "Chrome 移动端模拟",
+          "note": "横屏进行中的控件放得下；缺陷在暂停布局。"
+        },
+        "已发布站点": "not exercised"
+      }
+    },
+    {
+      "name": "横屏下的暂停布局",
+      "detail": "暂停、抽屉和 Escape 都不遮住竞技场",
+      "cells": {
+        "源服务器": {
+          "status": "failed",
+          "by": "评审人",
+          "method": "Chrome 移动端模拟，852×393",
+          "note": "横屏进行中的控件放得下；缺陷在暂停布局：暂停时竞技场被遮住。",
+          "evidence": "data/acceptance/coil/viewport-lifecycle.json:19-22"
+        },
+        "已发布站点": "not exercised"
+      }
+    },
+    {
+      "name": "外壳文字对比度",
+      "cells": {
+        "源服务器": {
+          "status": "failed",
+          "by": "评审人",
+          "note": "这是共享外壳的缺陷，在 Coil 中可见，不是 Coil 样式表自身的缺陷。修复由共享外壳负责。"
+        },
+        "已发布站点": {
+          "status": "failed",
+          "by": "门禁",
+          "note": "线上用的是同一份共享外壳样式表。"
+        }
+      }
+    },
+    {
+      "name": "减弱动态效果后粒子清除",
+      "cells": {
+        "源服务器": {
+          "status": "fixed",
+          "by": "负责人",
+          "note": "负责人称粒子层现在会在减弱动态效果时清除；评审人尚未重跑。"
+        },
+        "已发布站点": "not exercised"
+      }
+    },
+    {
+      "name": "能打完一局 Rook 对战",
+      "note": "Coil 的 Rook 实机对战还没有验证。Rook 在运行前就失败了，两个环境都是同一计费原因。",
+      "by": "评审人",
+      "cells": {
+        "源服务器": {
+          "status": "blocked",
+          "note": "Rook 在运行前就失败了：计费被阻断。",
+          "needs": "恢复 Rook 计费",
+          "evidence": "Coil 的 Rook 实机对战还没有验证。Rook 在运行前就失败了。"
+        },
+        "已发布站点": {
+          "status": "blocked",
+          "needs": "恢复 Rook 计费"
+        }
+      }
+    },
+    {
+      "name": "能打完一局 Wren 对战",
+      "cells": {
+        "源服务器": {
+          "status": "verified",
+          "by": "人工",
+          "method": "人工试玩"
+        },
+        "已发布站点": {
+          "status": "verified",
+          "by": "人工",
+          "method": "人工试玩"
+        }
+      }
+    },
+    {
+      "name": "本地测试与构建",
+      "cells": {
+        "源服务器": {
+          "status": "owner-reported",
+          "method": "npm test && npm run build",
+          "note": "负责人给出的结果称测试与构建通过；没有附上运行输出。"
+        },
+        "已发布站点": "n/a"
+      }
+    },
+    {
+      "name": "公开资源与构建产物一致",
+      "required": false,
+      "cells": {
+        "源服务器": "n/a",
+        "已发布站点": {
+          "status": "not exercised",
+          "note": "门禁把 public-asset-checksums.json 列为产出；本次结果没有包含它。"
+        }
+      }
+    }
+  ]
+}

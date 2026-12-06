@@ -1,0 +1,8 @@
+Card("待处理的 PR", [
+  List([
+    {title: "修复上传队列的竞态", detail: "#482 · sam · 2 项检查失败", icon: "git-pull-request", tone: "bad", value: Badge("失败", tone: "bad"), action: Send("给我看 #482 为什么失败")},
+    {title: "给设置页加暗色模式", detail: "#479 · maria · 待评审", icon: "git-pull-request", tone: "good", value: Badge("就绪", tone: "good"), action: Send("评审 #479")},
+    {title: "把 vitest 升到 4.1", detail: "#477 · dependabot", icon: "git-pull-request", value: "+12 −9", action: OpenUrl("https://github.com/vitest-dev/vitest/releases")},
+    {title: "草稿：重写同步引擎", detail: "#455 · sam · 已开 3 周", icon: "edit", tone: "warn", value: "草稿"}
+  ])
+])

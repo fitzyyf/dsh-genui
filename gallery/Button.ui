@@ -1,0 +1,5 @@
+Card("测试已通过。接下来做什么？", [
+  Button("创建 PR", Send("为这个分支创建 PR"), variant: "primary", icon: "GitPullRequest"),
+  Button("先跑 e2e 测试", Send("先跑 e2e 测试"), icon: "Play"),
+  Button("复制分支名", Copy("fix/upload-race"), icon: "Copy")
+])

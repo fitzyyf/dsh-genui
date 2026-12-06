@@ -1,0 +1,10 @@
+Card("Orbit 配色", [
+  Swatches([
+    {value: "#0B1020", name: "夜色"},
+    {value: "#1E3A8A", name: "深蓝"},
+    {value: "#38BDF8", name: "天空"},
+    {value: "#A7F3D0", name: "轨道绿"},
+    {value: "#F9A8D4", name: "花瓣"},
+    {value: "#FFFFFF", name: "雪白"}
+  ], label: "点一个颜色即可复制")
+])

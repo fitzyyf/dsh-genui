@@ -1,0 +1,12 @@
+Roadmap([
+  {title: "品牌焕新", start: "2026-09-07", end: "2026-09-25", lane: "设计", status: "done", owner: "Ana Lima"},
+  {title: "营销站点", start: "2026-09-21", end: "2026-10-16", lane: "设计", status: "active", progress: 70, owner: "Marta Rossi", after: "品牌焕新"},
+  {title: "媒体资料包", start: "2026-09-28", end: "2026-10-08", lane: "设计", status: "active", progress: 60, owner: "Ana Lima", detail: "明暗两套 2 倍截图；创始人照片还缺。"},
+  {title: "计费 v2", start: "2026-09-14", end: "2026-10-09", lane: "产品", status: "done", owner: "Jon Park"},
+  {title: "上手清单", start: "2026-10-01", days: 15, lane: "产品", status: "at-risk", progress: 40, owner: "Jon Park", detail: "设计改得晚，空状态文案还没定稿。"},
+  {title: "候补名单邀请", start: "2026-10-12", end: "2026-10-23", lane: "产品", status: "blocked", owner: "Marta Rossi", after: "计费 v2", detail: "卡在发信域名的 DKIM 记录上。"},
+  {title: "5 倍压力测试", start: "2026-10-13", end: "2026-10-20", lane: "基础设施", status: "planned", owner: "Dev Patel", after: "上手清单"},
+  {title: "状态页", start: "2026-10-19", end: "2026-10-27", lane: "基础设施", status: "planned", owner: "Dev Patel"},
+  {title: "公开测试", milestone: "2026-10-26", lane: "发布", after: "5 倍压力测试"},
+  {title: "发布日", milestone: "2026-11-03", lane: "发布", after: "公开测试"}
+])
