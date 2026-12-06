@@ -387,7 +387,7 @@ Agent 调用 MCP，拿回一组行。
 
 | 内容 | 路径 |
 |---|---|
-| 插件根目录 | `/Users/fitz/Documents/tools/genui-bundle/` |
+| 插件根目录 | `/Users/fitz/Documents/tools/dsh-genui/` |
 | Host 半部分 | `index.js`（600 KB） |
 | UI 层 | `client.js`（867 KB） |
 | 组件库示例 | `gallery/*.ui`（176 个） |
@@ -399,7 +399,7 @@ Agent 调用 MCP，拿回一组行。
 重建：
 
 ```bash
-cd /Users/fitz/Documents/tools/genui-bundle
+cd /Users/fitz/Documents/tools/dsh-genui
 npm run build      # 生成 index.js 与 client.js
 npm run typecheck  # tsc --noEmit
 ```
