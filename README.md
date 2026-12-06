@@ -2,6 +2,8 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+[English](README.md) · [中文](README.zh.md)
+
 dsh-genui — a DeepSeek Harness plugin. Agents answer with charts, diagrams,
 maps, plans, and forms drawn inside the Chat transcript, not pasted as Markdown
 tables.
@@ -32,7 +34,7 @@ network access.
 
 This plugin is a port of [anh-chu/paseo-plugin-genui](https://github.com/anh-chu/paseo-plugin-genui)
 (the "Generative UI" plugin for [Paseo](https://github.com/getpaseo/paseo),
-MIT/Apache-2.0 — see [its license](https://github.com/anh-chu/paseo-plugin-genui/blob/main/LICENSE)).
+Apache-2.0 — see [its license](https://github.com/anh-chu/paseo-plugin-genui/blob/main/LICENSE)).
 The component language, the 88-component catalog, the gallery examples, and the
 fence/gallery/render architecture originate there; this repository adapts them
 to the DeepSeek Harness plugin API — the Host half (`src/host/`, Harness
